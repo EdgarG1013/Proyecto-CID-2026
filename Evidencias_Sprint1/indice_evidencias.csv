@@ -1,0 +1,259 @@
+carpeta,archivo,codigo_guia,descripcion,archivo_original
+00_VirtualBox/A_red-NAT-inet-lab,001_virtualbox-herramientas-red.png,,VirtualBox: Herramientas > Red,Captura de pantalla 2026-11-24 220023.png
+00_VirtualBox/A_red-NAT-inet-lab,002_administrador-de-red-pestana-redes-nat-crear.png,,Administrador de red: pestaña Redes NAT > Crear,Captura de pantalla 2026-11-24 220135.png
+00_VirtualBox/A_red-NAT-inet-lab,003_red-nat-inet-lab-10.0.2.0-24-sin-dhcp.png,,Red NAT inet-lab 10.0.2.0/24 sin DHCP,Captura de pantalla 2026-11-24 220257.png
+01_Edge/A_crear-VM,001_vm-edge-general-y-memoria-512-mb.png,,VM Edge: General y memoria 512 MB,Captura de pantalla 2026-11-24 220530.png
+01_Edge/A_crear-VM,002_adaptador-1-red-nat-inet-lab.png,,Adaptador 1 Red NAT inet-lab,Captura de pantalla 2026-11-24 221559.png
+01_Edge/A_crear-VM,003_adaptador-2-red-interna-transito.png,,Adaptador 2 Red interna transito,Captura de pantalla 2026-11-24 223338.png
+01_Edge/B_instalar-Alpine,004_primer-arranque-kernel-panic-io-apic.png,,Primer arranque: kernel panic (IO-APIC),Captura de pantalla 2026-11-25 234713.png
+01_Edge/B_instalar-Alpine,005_arranque-correcto-de-alpine-3.24-login.png,,Arranque correcto de Alpine 3.24 (login),Captura de pantalla 2026-11-25 234920.png
+01_Edge/B_instalar-Alpine,006_setup-alpine-teclado-latam-y-hostname-edge.png,,setup-alpine: teclado latam y hostname edge,Captura de pantalla 2026-11-25 235035.png
+01_Edge/B_instalar-Alpine,007_setup-alpine-eth0-10.0.2.10-24-y-eth1-192.168.100.1-29.png,,setup-alpine: eth0 10.0.2.10/24 y eth1 192.168.100.1/29,Captura de pantalla 2026-11-25 235856.png
+01_Edge/B_instalar-Alpine,008_setup-alpine-zona-horaria-proxy-ntp-y-espejo-f.png,,"setup-alpine: zona horaria, proxy, NTP y espejo (f)",Captura de pantalla 2026-11-26 000334.png
+01_Edge/B_instalar-Alpine,009_espejos-con-404-y-creacion-del-usuario-edgar.png,,Espejos con 404 y creación del usuario edgar,Captura de pantalla 2026-11-26 000746.png
+01_Edge/B_instalar-Alpine,010_error-de-instalacion-syslinux-espejo-sin-3.24.png,,Error de instalación: syslinux (espejo sin 3.24),Captura de pantalla 2026-11-26 000917.png
+01_Edge/B_instalar-Alpine,011_correccion-repositorio-dl-cdn-y-setup-disk__EDGE-05.png,EDGE-05,Corrección: repositorio dl-cdn y setup-disk (EDGE-05),Captura de pantalla 2026-11-26 001744.png
+01_Edge/B_instalar-Alpine,012_quitar-la-iso-del-lector-optico.png,,Quitar la ISO del lector óptico,Captura de pantalla 2026-11-26 001809.png
+01_Edge/B_instalar-Alpine,013_arranque-desde-el-disco__EDGE-06.png,EDGE-06,Arranque desde el disco (EDGE-06),Captura de pantalla 2026-11-26 001910.png
+01_Edge/C_paquetes-y-red,014_virtualbox-red-reenvio-temporal-para-ssh.png,,VirtualBox > Red (reenvío temporal para SSH),Captura de pantalla 2026-11-26 002524.png
+01_Edge/C_paquetes-y-red,015_red-nat-inet-lab-regla-de-reenvio-temporal-2223.png,,Red NAT inet-lab: regla de reenvío temporal 2223,Captura de pantalla 2026-11-26 002553.png
+01_Edge/C_paquetes-y-red,016_ssh-temporal-desde-windows-puerto-2223.png,,SSH temporal desde Windows (puerto 2223),Captura de pantalla 2026-11-26 002638.png
+01_Edge/C_paquetes-y-red,017_apk-update-apk-upgrade.png,,apk update && apk upgrade,Captura de pantalla 2026-11-26 002750.png
+01_Edge/C_paquetes-y-red,018_su-root.png,,su - (root),Captura de pantalla 2026-11-26 002819.png
+01_Edge/C_paquetes-y-red,019_apk-add-iptables-iproute2-tcpdump-curl-nano-bind-tools.png,,apk add iptables iproute2 tcpdump curl nano bind-tools,Captura de pantalla 2026-11-26 002855.png
+01_Edge/C_paquetes-y-red,020_ping-a-10.0.2.1-y-1.1.1.1__EDGE-07.png,EDGE-07,Ping a 10.0.2.1 y 1.1.1.1 (EDGE-07),Captura de pantalla 2026-11-26 002925.png
+01_Edge/C_paquetes-y-red,021_nano-etc-network-interfaces.png,,nano /etc/network/interfaces,Captura de pantalla 2026-11-26 002947.png
+01_Edge/C_paquetes-y-red,022_interfaces-con-la-ip-10.0.2.11-de-mx2.png,,interfaces con la IP 10.0.2.11 de MX2,Captura de pantalla 2026-11-26 003044.png
+01_Edge/C_paquetes-y-red,023_networking-restart-e-ip-br-a__EDGE-08.png,EDGE-08,networking restart e ip -br a (EDGE-08),Captura de pantalla 2026-11-26 003237.png
+01_Edge/D_router-NAT-y-cortafuegos,024_ip-forward-1__EDGE-09.png,EDGE-09,ip_forward = 1 (EDGE-09),Captura de pantalla 2026-11-26 003318.png
+01_Edge/D_router-NAT-y-cortafuegos,025_nano-root-edge-fw.sh.png,,nano /root/edge-fw.sh,Captura de pantalla 2026-11-26 003340.png
+01_Edge/D_router-NAT-y-cortafuegos,026_script-edge-fw.sh.png,,Script edge-fw.sh,Captura de pantalla 2026-11-26 003400.png
+01_Edge/D_router-NAT-y-cortafuegos,027_aplicar-guardar-y-cargar-al-arranque-iptables-l__EDGE-10.png,EDGE-10,"Aplicar, guardar y cargar al arranque; iptables -L (EDGE-10)",Captura de pantalla 2026-11-26 003443.png
+01_Edge/D_router-NAT-y-cortafuegos,028_tabla-nat-masquerade-y-dnat__EDGE-11.png,EDGE-11,Tabla nat: MASQUERADE y DNAT (EDGE-11),Captura de pantalla 2026-11-26 003457.png
+01_Edge/D_router-NAT-y-cortafuegos,029_reboot.png,,reboot,Captura de pantalla 2026-11-26 003548.png
+01_Edge/D_router-NAT-y-cortafuegos,030_ssh-por-el-reenvio-ya-no-entra-cortafuegos-activo.png,,SSH por el reenvío ya no entra (cortafuegos activo),Captura de pantalla 2026-11-26 003656.png
+01_Edge/D_router-NAT-y-cortafuegos,031_retiro-de-la-regla-de-reenvio-temporal-en-inet-lab.png,,Retiro de la regla de reenvío temporal en inet-lab,Captura de pantalla 2026-11-26 003714.png
+01_Edge/D_router-NAT-y-cortafuegos,032_arranque-carga-iptables-ip-br-a.png,,Arranque: carga iptables; ip -br a,Captura de pantalla 2026-11-26 003802.png
+01_Edge/D_router-NAT-y-cortafuegos,033_tras-reinicio-ip-forward-y-nat-siguen__EDGE-12.png,EDGE-12,Tras reinicio: ip_forward y NAT siguen (EDGE-12),Captura de pantalla 2026-11-26 004508.png
+02_admin-vlan40/A_crear-VM,001_vm-admin-vlan40-general-y-memoria-512-mb.png,,VM admin-vlan40: General y memoria 512 MB,Captura de pantalla 2026-11-26 011230.png
+02_admin-vlan40/A_crear-VM,002_adaptador-1-red-interna-trunk-promiscuo__ADM-02.png,ADM-02,"Adaptador 1 Red interna trunk, promiscuo (ADM-02)",Captura de pantalla 2026-11-26 011516.png
+02_admin-vlan40/A_crear-VM,003_adaptador-2-nat-reenvio-de-puertos.png,,Adaptador 2 NAT > Reenvío de puertos,Captura de pantalla 2026-11-26 011924.png
+02_admin-vlan40/A_crear-VM,004_regla-de-reenvio-127.0.0.1-2222-22.png,,Regla de reenvío 127.0.0.1:2222 > 22,Captura de pantalla 2026-11-26 012022.png
+02_admin-vlan40/B_instalar-Alpine,005_setup-alpine-hostname-eth0-none-root.png,,"setup-alpine: hostname, eth0 none, root",Captura de pantalla 2026-11-26 012445.png
+02_admin-vlan40/B_instalar-Alpine,006_setup-alpine-ntp-espejo-dl-cdn-1-y-usuario-johnny.png,,"setup-alpine: NTP, espejo dl-cdn (1) y usuario johnny",Captura de pantalla 2026-11-26 084756.png
+02_admin-vlan40/B_instalar-Alpine,007_login-de-johnny-tras-instalar.png,,Login de johnny tras instalar,Captura de pantalla 2026-11-26 085030.png
+02_admin-vlan40/C_configurar-VLAN-40-y-SSH,008_apk-update-upgrade-y-apk-add-iproute2-curl-nano.png,,apk update/upgrade y apk add iproute2 curl nano,Captura de pantalla 2026-11-26 085256.png
+02_admin-vlan40/C_configurar-VLAN-40-y-SSH,009_allowtcpforwarding-yes-y-reinicio-de-sshd.png,,AllowTcpForwarding yes y reinicio de sshd,Captura de pantalla 2026-11-26 085748.png
+02_admin-vlan40/C_configurar-VLAN-40-y-SSH,010_interfaces-vlan-40-eth0.40-y-eth1.png,,interfaces: VLAN 40 (eth0.40) y eth1,Captura de pantalla 2026-11-26 085931.png
+02_admin-vlan40/C_configurar-VLAN-40-y-SSH,011_nano-etc-network-interfaces.png,,nano /etc/network/interfaces,Captura de pantalla 2026-11-26 090015.png
+02_admin-vlan40/C_configurar-VLAN-40-y-SSH,012_networking-restart-eth0.40-10.10.40.50-24.png,,networking restart: eth0.40 10.10.40.50/24,Captura de pantalla 2026-11-26 090149.png
+02_admin-vlan40/D_primer-uso-del-tunel,013_ping-a-pfsense-1-por-la-vlan-40.png,,Ping a pfSense-1 por la VLAN 40,Captura de pantalla 2026-11-26 102845.png
+02_admin-vlan40/D_primer-uso-del-tunel,014_navegador-por-el-tunel-aviso-de-certificado.png,,Navegador por el túnel: aviso de certificado,Captura de pantalla 2026-11-26 102949.png
+02_admin-vlan40/D_primer-uso-del-tunel,015_login-de-pfsense-1-por-el-tunel__ADM-06.png,ADM-06,Login de pfSense-1 por el túnel (ADM-06),Captura de pantalla 2026-11-26 103002.png
+02_admin-vlan40/E_incidente-NAT-y-solucion,016_incidente-sshd-t-sin-llaves-como-usuario.png,,Incidente: sshd -t sin llaves (como usuario),Captura de pantalla 2026-11-26 104249.png
+02_admin-vlan40/E_incidente-NAT-y-solucion,017_incidente-eth1-cambiada-a-dhcp.png,,Incidente: eth1 cambiada a dhcp,Captura de pantalla 2026-11-26 105306.png
+02_admin-vlan40/E_incidente-NAT-y-solucion,018_primer-intento-red-nat-admin-vlan-10.0.9.0-24.png,,Primer intento: Red NAT admin-vlan 10.0.9.0/24,Captura de pantalla 2026-11-26 112030.png
+02_admin-vlan40/E_incidente-NAT-y-solucion,019_solucion-red-nat-admin-vlan-10.0.2.0-24__ADM-01.png,ADM-01,Solución: Red NAT admin-vlan 10.0.2.0/24 (ADM-01),Captura de pantalla 2026-11-26 112257.png
+02_admin-vlan40/E_incidente-NAT-y-solucion,020_solucion-reenvio-127.0.0.1-2222-10.0.2.15-22.png,,Solución: reenvío 127.0.0.1:2222 > 10.0.2.15:22,Captura de pantalla 2026-11-26 112318.png
+02_admin-vlan40/E_incidente-NAT-y-solucion,021_solucion-adaptador-2-en-red-nat-admin-vlan__ADM-03.png,ADM-03,Solución: adaptador 2 en Red NAT admin-vlan (ADM-03),Captura de pantalla 2026-11-26 112359.png
+02_admin-vlan40/E_incidente-NAT-y-solucion,022_interfaces-eth1-dhcp-con-direccion-intermedio.png,,"interfaces: eth1 (dhcp con dirección, intermedio)",Captura de pantalla 2026-11-26 112553.png
+02_admin-vlan40/E_incidente-NAT-y-solucion,023_interfaces-eth1-fija-10.0.2.15-24-gw-10.0.2.1.png,,interfaces: eth1 fija 10.0.2.15/24 gw 10.0.2.1,Captura de pantalla 2026-11-26 112838.png
+02_admin-vlan40/E_incidente-NAT-y-solucion,024_ip-a-eth1-10.0.2.15-y-eth0.40-10.10.40.50__ADM-04.png,ADM-04,ip a: eth1 10.0.2.15 y eth0.40 10.10.40.50 (ADM-04),Captura de pantalla 2026-11-26 112919.png
+03_pfSense-1_parte-A/A_crear-VM,001_vm-pfsense-1-general-bsd-freebsd-64-bit-y-memoria__PF1-01-02.png,PF1-01/02,"VM pfSense-1: General (BSD, FreeBSD 64-bit) y memoria (PF1-01/02)",Captura de pantalla 2026-11-26 093557.png
+03_pfSense-1_parte-A/A_crear-VM,002_adaptador-1-transito__PF1-03.png,PF1-03,Adaptador 1 transito (PF1-03),Captura de pantalla 2026-11-26 094750.png
+03_pfSense-1_parte-A/A_crear-VM,003_adaptador-2-pfsync__PF1-04.png,PF1-04,Adaptador 2 pfsync (PF1-04),Captura de pantalla 2026-11-26 094800.png
+03_pfSense-1_parte-A/A_crear-VM,004_adaptador-3-trunk__PF1-05.png,PF1-05,Adaptador 3 trunk (PF1-05),Captura de pantalla 2026-11-26 094810.png
+03_pfSense-1_parte-A/A_crear-VM,005_adaptador-4-srv20__PF1-06.png,PF1-06,Adaptador 4 srv20 (PF1-06),Captura de pantalla 2026-11-26 094819.png
+03_pfSense-1_parte-A/B_instalar-pfSense,006_instalador-copyright.png,,Instalador: copyright,Captura de pantalla 2026-11-26 095510.png
+03_pfSense-1_parte-A/B_instalar-pfSense,007_instalador-install__PF1-07.png,PF1-07,Instalador: Install (PF1-07),Captura de pantalla 2026-11-26 095525.png
+03_pfSense-1_parte-A/B_instalar-pfSense,008_particionado-auto-zfs.png,,Particionado Auto (ZFS),Captura de pantalla 2026-11-26 095548.png
+03_pfSense-1_parte-A/B_instalar-pfSense,009_configuracion-zfs__PF1-08.png,PF1-08,Configuración ZFS (PF1-08),Captura de pantalla 2026-11-26 095624.png
+03_pfSense-1_parte-A/B_instalar-pfSense,010_tipo-stripe.png,,Tipo stripe,Captura de pantalla 2026-11-26 095647.png
+03_pfSense-1_parte-A/B_instalar-pfSense,011_disco-ada0.png,,Disco ada0,Captura de pantalla 2026-11-26 095704.png
+03_pfSense-1_parte-A/B_instalar-pfSense,012_confirmacion-de-borrado-del-disco.png,,Confirmación de borrado del disco,Captura de pantalla 2026-11-26 095730.png
+03_pfSense-1_parte-A/B_instalar-pfSense,013_instalacion-completa__PF1-09.png,PF1-09,Instalación completa (PF1-09),Captura de pantalla 2026-11-26 095853.png
+03_pfSense-1_parte-A/B_instalar-pfSense,014_apagado-desde-la-shell.png,,Apagado desde la shell,Captura de pantalla 2026-11-26 095914.png
+03_pfSense-1_parte-A/B_instalar-pfSense,015_quitar-la-iso-del-lector-optico.png,,Quitar la ISO del lector óptico,Captura de pantalla 2026-11-26 095937.png
+03_pfSense-1_parte-A/C_consola-VLAN-e-IP,016_primer-arranque-asignacion-automatica-wan-em0-lan-em1.png,,"Primer arranque: asignación automática (WAN em0, LAN em1)",Captura de pantalla 2026-11-26 100333.png
+03_pfSense-1_parte-A/C_consola-VLAN-e-IP,017_opcion-1-crear-vlan-10-sobre-em2.png,,Opción 1: crear VLAN 10 sobre em2,Captura de pantalla 2026-11-26 100659.png
+03_pfSense-1_parte-A/C_consola-VLAN-e-IP,018_vlan-40-y-50-sobre-em2.png,,VLAN 40 y 50 sobre em2,Captura de pantalla 2026-11-26 100750.png
+03_pfSense-1_parte-A/C_consola-VLAN-e-IP,019_lista-de-las-4-vlan__PF1-10.png,PF1-10,Lista de las 4 VLAN (PF1-10),Captura de pantalla 2026-11-26 100809.png
+03_pfSense-1_parte-A/C_consola-VLAN-e-IP,020_asignacion-wan-lan-y-opt1-a-opt5.png,,"Asignación WAN, LAN y OPT1 a OPT5",Captura de pantalla 2026-11-26 101313.png
+03_pfSense-1_parte-A/C_consola-VLAN-e-IP,021_resumen-de-asignacion__PF1-11.png,PF1-11,Resumen de asignación (PF1-11),Captura de pantalla 2026-11-26 101348.png
+03_pfSense-1_parte-A/C_consola-VLAN-e-IP,022_menu-de-consola-con-la-nueva-asignacion.png,,Menú de consola con la nueva asignación,Captura de pantalla 2026-11-26 101445.png
+03_pfSense-1_parte-A/C_consola-VLAN-e-IP,023_opcion-2-elegir-interfaz.png,,Opción 2: elegir interfaz,Captura de pantalla 2026-11-26 101642.png
+03_pfSense-1_parte-A/C_consola-VLAN-e-IP,024_wan-192.168.100.2-29.png,,WAN 192.168.100.2/29,Captura de pantalla 2026-11-26 101927.png
+03_pfSense-1_parte-A/C_consola-VLAN-e-IP,025_wan-gateway-192.168.100.1-por-defecto.png,,WAN: gateway 192.168.100.1 por defecto,Captura de pantalla 2026-11-26 102053.png
+03_pfSense-1_parte-A/C_consola-VLAN-e-IP,026_wan-configurada-en-192.168.100.2-29.png,,WAN configurada en 192.168.100.2/29,Captura de pantalla 2026-11-26 102108.png
+03_pfSense-1_parte-A/C_consola-VLAN-e-IP,027_opcion-2-lan.png,,Opción 2 > LAN,Captura de pantalla 2026-11-26 102147.png
+03_pfSense-1_parte-A/C_consola-VLAN-e-IP,028_lan-10.10.40.2-24.png,,LAN 10.10.40.2/24,Captura de pantalla 2026-11-26 102322.png
+03_pfSense-1_parte-A/C_consola-VLAN-e-IP,029_lan-configurada-sin-dhcp-https.png,,"LAN configurada (sin DHCP, HTTPS)",Captura de pantalla 2026-11-26 102422.png
+03_pfSense-1_parte-A/C_consola-VLAN-e-IP,030_menu-de-consola-con-wan-y-lan__PF1-12.png,PF1-12,Menú de consola con WAN y LAN (PF1-12),Captura de pantalla 2026-11-26 102443.png
+03_pfSense-1_parte-A/C_consola-VLAN-e-IP,031_ping-a-192.168.100.1__PF1-13.png,PF1-13,Ping a 192.168.100.1 (PF1-13),Captura de pantalla 2026-11-26 102653.png
+03_pfSense-1_parte-A/C_consola-VLAN-e-IP,032_ping-a-1.1.1.1__PF1-13.png,PF1-13,Ping a 1.1.1.1 (PF1-13),Captura de pantalla 2026-11-26 102721.png
+03_pfSense-1_parte-A/D_asistente-y-usuario-admin,033_asistente-bienvenida.png,,Asistente: bienvenida,Captura de pantalla 2026-11-26 104545.png
+03_pfSense-1_parte-A/D_asistente-y-usuario-admin,034_asistente-paso-1-de-9.png,,Asistente: paso 1 de 9,Captura de pantalla 2026-11-26 104616.png
+03_pfSense-1_parte-A/D_asistente-y-usuario-admin,035_general-information-valores-iniciales.png,,General Information (valores iniciales),Captura de pantalla 2026-11-26 104744.png
+03_pfSense-1_parte-A/D_asistente-y-usuario-admin,036_general-information-pfsense-1-tempest.lab__PF1-14.png,PF1-14,General Information: pfSense-1 / tempest.lab (PF1-14),Captura de pantalla 2026-11-26 104804.png
+03_pfSense-1_parte-A/D_asistente-y-usuario-admin,037_time-server-america-bogota.png,,Time Server America/Bogota,Captura de pantalla 2026-11-26 113052.png
+03_pfSense-1_parte-A/D_asistente-y-usuario-admin,038_wan-con-rfc1918-desmarcado__PF1-15.png,PF1-15,WAN con RFC1918 desmarcado (PF1-15),Captura de pantalla 2026-11-26 113258.png
+03_pfSense-1_parte-A/D_asistente-y-usuario-admin,039_lan-10.10.40.2-24.png,,LAN 10.10.40.2/24,Captura de pantalla 2026-11-26 113322.png
+03_pfSense-1_parte-A/D_asistente-y-usuario-admin,040_contrasena-de-admin-oculta.png,,Contraseña de admin (oculta),Captura de pantalla 2026-11-26 113404.png
+NO_SUBIR_capturas_con_datos_sensibles,(retirada),,Contraseña de admin (zoom con nota a mano),Captura de pantalla 2026-11-26 113408.png
+03_pfSense-1_parte-A/D_asistente-y-usuario-admin,041_reload-configuration.png,,Reload configuration,Captura de pantalla 2026-11-26 113452.png
+03_pfSense-1_parte-A/D_asistente-y-usuario-admin,042_asistente-completado-paso-9-de-9.png,,Asistente completado (paso 9 de 9),Captura de pantalla 2026-11-26 113509.png
+03_pfSense-1_parte-A/D_asistente-y-usuario-admin,043_dashboard-aviso-de-copyright-accept.png,,Dashboard: aviso de copyright (Accept),Captura de pantalla 2026-11-26 113523.png
+03_pfSense-1_parte-A/D_asistente-y-usuario-admin,044_dashboard-de-pfsense-1-2.7.2-admin-10.10.40.50__PF1-16.png,PF1-16,"Dashboard de pfSense-1 (2.7.2, admin@10.10.40.50) (PF1-16)",Captura de pantalla 2026-11-26 114248.png
+03_pfSense-1_parte-A/D_asistente-y-usuario-admin,045_menu-system-user-manager.png,,Menú System > User Manager,Captura de pantalla 2026-11-26 114317.png
+03_pfSense-1_parte-A/D_asistente-y-usuario-admin,046_crear-usuario-administrador-tempest-grupo-admins.png,,Crear usuario administrador Tempest (grupo admins),Captura de pantalla 2026-11-26 114728.png
+03_pfSense-1_parte-A/D_asistente-y-usuario-admin,047_lista-de-usuarios-tempest-y-admin.png,,Lista de usuarios: Tempest y admin,Captura de pantalla 2026-11-26 114744.png
+03_pfSense-1_parte-A/D_asistente-y-usuario-admin,048_login-con-el-usuario-tempest.png,,Login con el usuario Tempest,Captura de pantalla 2026-11-26 114758.png
+03_pfSense-1_parte-A/D_asistente-y-usuario-admin,049_dashboard-como-tempest.png,,Dashboard como Tempest,Captura de pantalla 2026-11-26 114814.png
+03_pfSense-1_parte-A/E_interfaces-ajustes-y-regla-SYNC,050_menu-interfaces-assignments.png,,Menú Interfaces > Assignments,Captura de pantalla 2026-11-26 125050.png
+03_pfSense-1_parte-A/E_interfaces-ajustes-y-regla-SYNC,051_assignments-opt1-seleccionada.png,,Assignments: OPT1 seleccionada,Captura de pantalla 2026-11-26 125125.png
+03_pfSense-1_parte-A/E_interfaces-ajustes-y-regla-SYNC,052_opt1-sync-172.16.0.1-30__PF1-18.png,PF1-18,OPT1 > SYNC 172.16.0.1/30 (PF1-18),Captura de pantalla 2026-11-26 125310.png
+03_pfSense-1_parte-A/E_interfaces-ajustes-y-regla-SYNC,053_assignments-opt2-seleccionada.png,,Assignments: OPT2 seleccionada,Captura de pantalla 2026-11-26 125448.png
+03_pfSense-1_parte-A/E_interfaces-ajustes-y-regla-SYNC,054_opt2-usuarios-10.10.10.2-24.png,,OPT2 > USUARIOS 10.10.10.2/24,Captura de pantalla 2026-11-26 125601.png
+03_pfSense-1_parte-A/E_interfaces-ajustes-y-regla-SYNC,055_opt3-dmz-10.10.30.2-24.png,,OPT3 > DMZ 10.10.30.2/24,Captura de pantalla 2026-11-26 130113.png
+03_pfSense-1_parte-A/E_interfaces-ajustes-y-regla-SYNC,056_opt4-invitados-10.10.50.2-24.png,,OPT4 > INVITADOS 10.10.50.2/24,Captura de pantalla 2026-11-26 130234.png
+03_pfSense-1_parte-A/E_interfaces-ajustes-y-regla-SYNC,057_opt5-servidores-10.10.20.2-24.png,,OPT5 > SERVIDORES 10.10.20.2/24,Captura de pantalla 2026-11-26 130404.png
+03_pfSense-1_parte-A/E_interfaces-ajustes-y-regla-SYNC,058_lan-gestion.png,,LAN > GESTION,Captura de pantalla 2026-11-26 130513.png
+03_pfSense-1_parte-A/E_interfaces-ajustes-y-regla-SYNC,059_assignments-final-con-los-7-nombres__PF1-17.png,PF1-17,Assignments final con los 7 nombres (PF1-17),Captura de pantalla 2026-11-26 130548.png
+03_pfSense-1_parte-A/E_interfaces-ajustes-y-regla-SYNC,060_menu-system-advanced.png,,Menú System > Advanced,Captura de pantalla 2026-11-26 130634.png
+03_pfSense-1_parte-A/E_interfaces-ajustes-y-regla-SYNC,061_advanced-pestana-networking.png,,Advanced: pestaña Networking,Captura de pantalla 2026-11-26 130705.png
+03_pfSense-1_parte-A/E_interfaces-ajustes-y-regla-SYNC,062_disable-hardware-checksum-offload__PF1-19.png,PF1-19,Disable hardware checksum offload (PF1-19),Captura de pantalla 2026-11-26 131758.png
+03_pfSense-1_parte-A/E_interfaces-ajustes-y-regla-SYNC,063_aviso-de-reinicio-por-el-cambio-de-checksum.png,,Aviso de reinicio por el cambio de checksum,Captura de pantalla 2026-11-26 131845.png
+03_pfSense-1_parte-A/E_interfaces-ajustes-y-regla-SYNC,064_dashboard-tras-reinicio-status-interfaces.png,,Dashboard tras reinicio > Status > Interfaces,Captura de pantalla 2026-11-26 132548.png
+03_pfSense-1_parte-A/E_interfaces-ajustes-y-regla-SYNC,065_status-interfaces-wan-gestion-sync.png,,"Status Interfaces: WAN, GESTION, SYNC",Captura de pantalla 2026-11-26 132617.png
+03_pfSense-1_parte-A/E_interfaces-ajustes-y-regla-SYNC,066_status-interfaces-usuarios-dmz-invitados-servidores__PF1-21.png,PF1-21,"Status Interfaces: USUARIOS, DMZ, INVITADOS, SERVIDORES (PF1-21)",Captura de pantalla 2026-11-26 132625.png
+03_pfSense-1_parte-A/E_interfaces-ajustes-y-regla-SYNC,067_menu-firewall-rules.png,,Menú Firewall > Rules,Captura de pantalla 2026-11-26 141035.png
+03_pfSense-1_parte-A/E_interfaces-ajustes-y-regla-SYNC,068_rules-sync-vacia-add.png,,Rules SYNC vacía > Add,Captura de pantalla 2026-11-26 141101.png
+03_pfSense-1_parte-A/E_interfaces-ajustes-y-regla-SYNC,069_regla-sync-accion-interfaz-y-origen.png,,"Regla SYNC: acción, interfaz y origen",Captura de pantalla 2026-11-26 141320.png
+03_pfSense-1_parte-A/E_interfaces-ajustes-y-regla-SYNC,070_regla-sync-descripcion.png,,Regla SYNC: descripción,Captura de pantalla 2026-11-26 141346.png
+03_pfSense-1_parte-A/E_interfaces-ajustes-y-regla-SYNC,071_regla-sync-creada__PF1-20.png,PF1-20,Regla SYNC creada (PF1-20),Captura de pantalla 2026-11-26 141411.png
+04_pfSense-2/A_crear-VM,001_vm-general-bsd-freebsd-64-bit-y-memoria__PF2-01-02.png,PF2-01/02,"VM: General (BSD, FreeBSD 64-bit) y memoria (PF2-01/02)",Captura de pantalla 2026-11-26 132734.png
+04_pfSense-2/A_crear-VM,002_adaptador-1-transito__PF2-03.png,PF2-03,Adaptador 1 transito (PF2-03),Captura de pantalla 2026-11-26 133014.png
+04_pfSense-2/A_crear-VM,003_adaptador-2-pfsync__PF2-04.png,PF2-04,Adaptador 2 pfsync (PF2-04),Captura de pantalla 2026-11-26 133021.png
+04_pfSense-2/A_crear-VM,004_adaptador-3-trunk__PF2-05.png,PF2-05,Adaptador 3 trunk (PF2-05),Captura de pantalla 2026-11-26 133027.png
+04_pfSense-2/A_crear-VM,005_adaptador-4-srv20__PF2-06.png,PF2-06,Adaptador 4 srv20 (PF2-06),Captura de pantalla 2026-11-26 133037.png
+04_pfSense-2/B_instalar-pfSense,006_instalador-copyright.png,,Instalador: copyright,Captura de pantalla 2026-11-26 133258.png
+04_pfSense-2/B_instalar-pfSense,007_instalador-install.png,,Instalador: Install,Captura de pantalla 2026-11-26 133309.png
+04_pfSense-2/B_instalar-pfSense,008_particionado-auto-zfs.png,,Particionado Auto (ZFS),Captura de pantalla 2026-11-26 133320.png
+04_pfSense-2/B_instalar-pfSense,009_configuracion-zfs__PF2-07.png,PF2-07,Configuración ZFS (PF2-07),Captura de pantalla 2026-11-26 133331.png
+04_pfSense-2/B_instalar-pfSense,010_tipo-stripe.png,,Tipo stripe,Captura de pantalla 2026-11-26 133343.png
+04_pfSense-2/B_instalar-pfSense,011_disco-ada0.png,,Disco ada0,Captura de pantalla 2026-11-26 133353.png
+04_pfSense-2/B_instalar-pfSense,012_confirmacion-de-borrado-del-disco.png,,Confirmación de borrado del disco,Captura de pantalla 2026-11-26 133405.png
+04_pfSense-2/B_instalar-pfSense,013_instalacion-completa__PF2-08.png,PF2-08,Instalación completa (PF2-08),Captura de pantalla 2026-11-26 133543.png
+04_pfSense-2/B_instalar-pfSense,014_apagado-desde-la-shell.png,,Apagado desde la shell,Captura de pantalla 2026-11-26 133601.png
+04_pfSense-2/B_instalar-pfSense,015_quitar-la-iso-del-lector-optico.png,,Quitar la ISO del lector óptico,Captura de pantalla 2026-11-26 133624.png
+04_pfSense-2/C_consola-VLAN-e-IP,016_consola-crear-vlan-y.png,,Consola: crear VLAN (y),Captura de pantalla 2026-11-26 135306.png
+04_pfSense-2/C_consola-VLAN-e-IP,017_vlan-40-y-50-sobre-em2.png,,VLAN 40 y 50 sobre em2,Captura de pantalla 2026-11-26 135358.png
+04_pfSense-2/C_consola-VLAN-e-IP,018_lista-de-vlan-y-asignacion-wan-lan__PF2-09.png,PF2-09,Lista de VLAN y asignación WAN/LAN (PF2-09),Captura de pantalla 2026-11-26 135604.png
+04_pfSense-2/C_consola-VLAN-e-IP,019_asignacion-opt1-a-opt5.png,,Asignación OPT1 a OPT5,Captura de pantalla 2026-11-26 135724.png
+04_pfSense-2/C_consola-VLAN-e-IP,020_resumen-de-asignacion__PF2-10.png,PF2-10,Resumen de asignación (PF2-10),Captura de pantalla 2026-11-26 135740.png
+04_pfSense-2/C_consola-VLAN-e-IP,021_menu-de-consola-opcion-2.png,,"Menú de consola, opción 2",Captura de pantalla 2026-11-26 135841.png
+04_pfSense-2/C_consola-VLAN-e-IP,022_wan-192.168.100.3-29.png,,WAN 192.168.100.3/29,Captura de pantalla 2026-11-26 135937.png
+04_pfSense-2/C_consola-VLAN-e-IP,023_wan-gateway-192.168.100.1-configurado.png,,WAN gateway 192.168.100.1 configurado,Captura de pantalla 2026-11-26 140059.png
+04_pfSense-2/C_consola-VLAN-e-IP,024_opcion-2-lan.png,,Opción 2 > LAN,Captura de pantalla 2026-11-26 140126.png
+04_pfSense-2/C_consola-VLAN-e-IP,025_lan-10.10.40.3-24.png,,LAN 10.10.40.3/24,Captura de pantalla 2026-11-26 140239.png
+04_pfSense-2/C_consola-VLAN-e-IP,026_menu-de-consola-con-wan-y-lan__PF2-11.png,PF2-11,Menú de consola con WAN y LAN (PF2-11),Captura de pantalla 2026-11-26 140300.png
+04_pfSense-2/C_consola-VLAN-e-IP,027_ping-a-192.168.100.1__PF2-12.png,PF2-12,Ping a 192.168.100.1 (PF2-12),Captura de pantalla 2026-11-26 140329.png
+04_pfSense-2/C_consola-VLAN-e-IP,028_pantalla-de-transicion-de-la-consola.png,,Pantalla de transición de la consola,Captura de pantalla 2026-11-26 140442.png
+04_pfSense-2/C_consola-VLAN-e-IP,029_ping-a-1.1.1.1__PF2-12.png,PF2-12,Ping a 1.1.1.1 (PF2-12),Captura de pantalla 2026-11-26 140449.png
+04_pfSense-2/D_asistente,030_login-de-pfsense-2-puerto-9443.png,,Login de pfSense-2 (puerto 9443),Captura de pantalla 2026-11-26 144419.png
+04_pfSense-2/D_asistente,031_asistente-bienvenida.png,,Asistente: bienvenida,Captura de pantalla 2026-11-26 144438.png
+04_pfSense-2/D_asistente,032_general-information-pfsense-2-tempest.lab__PF2-13.png,PF2-13,General Information pfSense-2 / tempest.lab (PF2-13),Captura de pantalla 2026-11-26 144522.png
+04_pfSense-2/D_asistente,033_time-server-america-bogota.png,,Time Server America/Bogota,Captura de pantalla 2026-11-26 144548.png
+04_pfSense-2/D_asistente,034_wan-con-rfc1918-desmarcado__PF2-14.png,PF2-14,WAN con RFC1918 desmarcado (PF2-14),Captura de pantalla 2026-11-26 144630.png
+04_pfSense-2/D_asistente,035_lan-10.10.40.3-24.png,,LAN 10.10.40.3/24,Captura de pantalla 2026-11-26 144642.png
+04_pfSense-2/D_asistente,036_asistente-completado.png,,Asistente completado,Captura de pantalla 2026-11-26 144710.png
+04_pfSense-2/D_asistente,037_dashboard-aviso-de-copyright.png,,Dashboard: aviso de copyright,Captura de pantalla 2026-11-26 144728.png
+04_pfSense-2/E_interfaces-ajustes-regla-SYNC-y-pfsync,038_dashboard-interfaces-assignments__PF2-15.png,PF2-15,Dashboard > Interfaces > Assignments (PF2-15),Captura de pantalla 2026-11-26 144808.png
+04_pfSense-2/E_interfaces-ajustes-regla-SYNC-y-pfsync,039_assignments-opt1-seleccionada.png,,Assignments: OPT1 seleccionada,Captura de pantalla 2026-11-26 144908.png
+04_pfSense-2/E_interfaces-ajustes-regla-SYNC-y-pfsync,040_opt1-sync-172.16.0.2-30.png,,OPT1 > SYNC 172.16.0.2/30,Captura de pantalla 2026-11-26 145017.png
+04_pfSense-2/E_interfaces-ajustes-regla-SYNC-y-pfsync,041_assignments-opt2-seleccionada.png,,Assignments: OPT2 seleccionada,Captura de pantalla 2026-11-26 145055.png
+04_pfSense-2/E_interfaces-ajustes-regla-SYNC-y-pfsync,042_opt2-usuarios-10.10.10.3-24.png,,OPT2 > USUARIOS 10.10.10.3/24,Captura de pantalla 2026-11-26 145218.png
+04_pfSense-2/E_interfaces-ajustes-regla-SYNC-y-pfsync,043_opt3-dmz-10.10.30.3-24-editando.png,,OPT3 > DMZ 10.10.30.3/24 (editando),Captura de pantalla 2026-11-26 145525.png
+04_pfSense-2/E_interfaces-ajustes-regla-SYNC-y-pfsync,044_assignments-opt3-seleccionada.png,,Assignments: OPT3 seleccionada,Captura de pantalla 2026-11-26 145627.png
+04_pfSense-2/E_interfaces-ajustes-regla-SYNC-y-pfsync,045_opt3-dmz-10.10.30.3-24.png,,OPT3 > DMZ 10.10.30.3/24,Captura de pantalla 2026-11-26 145720.png
+04_pfSense-2/E_interfaces-ajustes-regla-SYNC-y-pfsync,046_assignments-opt4-seleccionada.png,,Assignments: OPT4 seleccionada,Captura de pantalla 2026-11-26 145834.png
+04_pfSense-2/E_interfaces-ajustes-regla-SYNC-y-pfsync,047_opt4-invitados-10.10.50.3-24.png,,OPT4 > INVITADOS 10.10.50.3/24,Captura de pantalla 2026-11-26 145920.png
+04_pfSense-2/E_interfaces-ajustes-regla-SYNC-y-pfsync,048_assignments-opt5-seleccionada.png,,Assignments: OPT5 seleccionada,Captura de pantalla 2026-11-26 145952.png
+04_pfSense-2/E_interfaces-ajustes-regla-SYNC-y-pfsync,049_opt5-servidores-10.10.20.3-24.png,,OPT5 > SERVIDORES 10.10.20.3/24,Captura de pantalla 2026-11-26 150048.png
+04_pfSense-2/E_interfaces-ajustes-regla-SYNC-y-pfsync,050_assignments-lan-seleccionada.png,,Assignments: LAN seleccionada,Captura de pantalla 2026-11-26 150111.png
+04_pfSense-2/E_interfaces-ajustes-regla-SYNC-y-pfsync,051_lan-gestion-10.10.40.3-24.png,,LAN > GESTION 10.10.40.3/24,Captura de pantalla 2026-11-26 150152.png
+04_pfSense-2/E_interfaces-ajustes-regla-SYNC-y-pfsync,052_assignments-final__PF2-16.png,PF2-16,Assignments final (PF2-16),Captura de pantalla 2026-11-26 150245.png
+04_pfSense-2/E_interfaces-ajustes-regla-SYNC-y-pfsync,053_menu-system-advanced.png,,Menú System > Advanced,Captura de pantalla 2026-11-26 150314.png
+04_pfSense-2/E_interfaces-ajustes-regla-SYNC-y-pfsync,054_advanced-networking.png,,Advanced > Networking,Captura de pantalla 2026-11-26 150343.png
+04_pfSense-2/E_interfaces-ajustes-regla-SYNC-y-pfsync,055_disable-hardware-checksum-offload__PF2-17.png,PF2-17,Disable hardware checksum offload (PF2-17),Captura de pantalla 2026-11-26 150404.png
+04_pfSense-2/E_interfaces-ajustes-regla-SYNC-y-pfsync,056_reinicio.png,,Reinicio,Captura de pantalla 2026-11-26 150443.png
+04_pfSense-2/E_interfaces-ajustes-regla-SYNC-y-pfsync,057_dashboard-firewall-rules.png,,Dashboard > Firewall > Rules,Captura de pantalla 2026-11-26 151859.png
+04_pfSense-2/E_interfaces-ajustes-regla-SYNC-y-pfsync,058_rules-pestana-wan-add.png,,Rules: pestaña WAN > Add,Captura de pantalla 2026-11-26 151927.png
+04_pfSense-2/E_interfaces-ajustes-regla-SYNC-y-pfsync,059_regla-sync-en-pfsense-2__PF2-18.png,PF2-18,Regla SYNC en pfSense-2 (PF2-18),Captura de pantalla 2026-11-26 152050.png
+04_pfSense-2/E_interfaces-ajustes-regla-SYNC-y-pfsync,060_lista-de-reglas-tras-guardar-la-regla-sync.png,,Lista de reglas tras guardar la regla SYNC,Captura de pantalla 2026-11-26 152119.png
+04_pfSense-2/E_interfaces-ajustes-regla-SYNC-y-pfsync,061_menu-system-high-availability.png,,Menú System > High Availability,Captura de pantalla 2026-11-26 152142.png
+04_pfSense-2/E_interfaces-ajustes-regla-SYNC-y-pfsync,062_high-avail.-sync-pfsync-lleno-xmlrpc-vacio__PF2-19.png,PF2-19,"High Avail. Sync: pfsync lleno, XMLRPC vacío (PF2-19)",Captura de pantalla 2026-11-26 152300.png
+04_pfSense-2/E_interfaces-ajustes-regla-SYNC-y-pfsync,063_menu-diagnostics-ping.png,,Menú Diagnostics > Ping,Captura de pantalla 2026-11-26 152342.png
+04_pfSense-2/E_interfaces-ajustes-regla-SYNC-y-pfsync,064_ping-por-sync-a-172.16.0.1__PF2-20.png,PF2-20,Ping por SYNC a 172.16.0.1 (PF2-20),Captura de pantalla 2026-11-26 153815.png
+05_pfSense-1_parte-B/F_sincronizacion-HA,001_menu-system-high-availability.png,,Menú System > High Availability,Captura de pantalla 2026-11-26 155823.png
+05_pfSense-1_parte-B/F_sincronizacion-HA,002_high-avail.-sync-pfsync-xmlrpc__PF1-22.png,PF1-22,High Avail. Sync: pfsync + XMLRPC (PF1-22),Captura de pantalla 2026-11-26 161123.png
+05_pfSense-1_parte-B/F_sincronizacion-HA,003_high-avail.-sync-guardado-firewall-rules.png,,High Avail. Sync guardado > Firewall > Rules,Captura de pantalla 2026-11-26 161622.png
+05_pfSense-1_parte-B/F_sincronizacion-HA,004_pfSense-2_regla-sync-sincronizada-en-pfsense-2__PF2-21.png,PF2-21,Regla SYNC sincronizada en pfSense-2 (PF2-21),Captura de pantalla 2026-11-26 161821.png
+05_pfSense-1_parte-B/G_IP-virtuales-CARP,005_menu-firewall-virtual-ips.png,,Menú Firewall > Virtual IPs,Captura de pantalla 2026-11-26 163050.png
+05_pfSense-1_parte-B/G_IP-virtuales-CARP,006_vip-carp-wan-192.168.100.4-vhid-1__PF1-23.png,PF1-23,VIP CARP WAN 192.168.100.4 VHID 1 (PF1-23),Captura de pantalla 2026-11-26 163315.png
+NO_SUBIR_capturas_con_datos_sensibles,(retirada),,VIP CARP WAN 192.168.100.4 (zoom),Captura de pantalla 2026-11-26 163332.png
+05_pfSense-1_parte-B/G_IP-virtuales-CARP,007_vip-carp-wan-192.168.100.5-vhid-2.png,,VIP CARP WAN 192.168.100.5 VHID 2,Captura de pantalla 2026-11-26 163505.png
+05_pfSense-1_parte-B/G_IP-virtuales-CARP,008_vip-carp-usuarios-10.10.10.1-vhid-10.png,,VIP CARP USUARIOS 10.10.10.1 VHID 10,Captura de pantalla 2026-11-26 163610.png
+05_pfSense-1_parte-B/G_IP-virtuales-CARP,009_vip-carp-servidores-10.10.20.1-vhid-20.png,,VIP CARP SERVIDORES 10.10.20.1 VHID 20,Captura de pantalla 2026-11-26 163801.png
+05_pfSense-1_parte-B/G_IP-virtuales-CARP,010_vip-carp-dmz-10.10.30.1-vhid-30.png,,VIP CARP DMZ 10.10.30.1 VHID 30,Captura de pantalla 2026-11-26 163903.png
+05_pfSense-1_parte-B/G_IP-virtuales-CARP,011_vip-carp-gestion-10.10.40.1-vhid-40.png,,VIP CARP GESTION 10.10.40.1 VHID 40,Captura de pantalla 2026-11-26 164001.png
+05_pfSense-1_parte-B/G_IP-virtuales-CARP,012_vip-carp-invitados-10.10.50.1-vhid-50.png,,VIP CARP INVITADOS 10.10.50.1 VHID 50,Captura de pantalla 2026-11-26 164050.png
+05_pfSense-1_parte-B/G_IP-virtuales-CARP,013_lista-de-las-7-vip__PF1-24.png,PF1-24,Lista de las 7 VIP (PF1-24),Captura de pantalla 2026-11-26 164117.png
+05_pfSense-1_parte-B/G_IP-virtuales-CARP,014_status-carp-todo-master__PF1-25.png,PF1-25,Status CARP: todo MASTER (PF1-25),Captura de pantalla 2026-11-26 164910.png
+05_pfSense-1_parte-B/G_IP-virtuales-CARP,015_pfSense-2_status-carp-todo-backup__PF2-22.png,PF2-22,Status CARP: todo BACKUP (PF2-22),Captura de pantalla 2026-11-26 164931.png
+05_pfSense-1_parte-B/H_NAT-saliente,016_menu-firewall-nat.png,,Menú Firewall > NAT,Captura de pantalla 2026-11-26 165008.png
+05_pfSense-1_parte-B/H_NAT-saliente,017_nat-saliente-formulario-inicial.png,,NAT saliente: formulario inicial,Captura de pantalla 2026-11-26 165430.png
+05_pfSense-1_parte-B/H_NAT-saliente,018_nat-saliente-corregido-ipv4-y-vip-192.168.100.4.png,,NAT saliente corregido: IPv4 y VIP 192.168.100.4,Captura de pantalla 2026-11-26 165605.png
+05_pfSense-1_parte-B/H_NAT-saliente,019_outbound-nat-hibrido-con-la-regla__PF1-26.png,PF1-26,Outbound NAT híbrido con la regla (PF1-26),Captura de pantalla 2026-11-26 165628.png
+05_pfSense-1_parte-B/I_DHCP-failover,020_cambios-aplicados-services-dhcp-server.png,,Cambios aplicados > Services > DHCP Server,Captura de pantalla 2026-11-26 170733.png
+05_pfSense-1_parte-B/I_DHCP-failover,021_dhcp-usuarios-opciones-generales.png,,DHCP USUARIOS: opciones generales,Captura de pantalla 2026-11-26 171142.png
+05_pfSense-1_parte-B/I_DHCP-failover,022_dhcp-usuarios-otras-opciones-domain-name-con-ip.png,,DHCP USUARIOS: otras opciones (Domain Name con IP),Captura de pantalla 2026-11-26 171158.png
+05_pfSense-1_parte-B/I_DHCP-failover,023_dhcp-usuarios-habilitado-y-rango__PF1-27.png,PF1-27,DHCP USUARIOS: habilitado y rango (PF1-27),Captura de pantalla 2026-11-26 171350.png
+05_pfSense-1_parte-B/I_DHCP-failover,024_dhcp-usuarios-corregido-tempest.lab-y-failover-10.10.10.3.png,,DHCP USUARIOS corregido: tempest.lab y failover 10.10.10.3,Captura de pantalla 2026-11-26 171426.png
+05_pfSense-1_parte-B/I_DHCP-failover,025_dhcp-invitados-habilitado-y-rango__PF1-28.png,PF1-28,DHCP INVITADOS: habilitado y rango (PF1-28),Captura de pantalla 2026-11-26 171647.png
+05_pfSense-1_parte-B/I_DHCP-failover,026_dhcp-invitados-gateway-dominio-y-failover-10.10.50.3.png,,"DHCP INVITADOS: gateway, dominio y failover 10.10.50.3",Captura de pantalla 2026-11-26 171718.png
+05_pfSense-1_parte-B/J_alias-y-reglas,027_cambios-aplicados-firewall-aliases.png,,Cambios aplicados > Firewall > Aliases,Captura de pantalla 2026-11-26 171828.png
+05_pfSense-1_parte-B/J_alias-y-reglas,028_alias-red-privada.png,,Alias RED_PRIVADA,Captura de pantalla 2026-11-26 172202.png
+05_pfSense-1_parte-B/J_alias-y-reglas,029_alias-puertos-web.png,,Alias PUERTOS_WEB,Captura de pantalla 2026-11-26 172244.png
+05_pfSense-1_parte-B/J_alias-y-reglas,030_lista-de-alias__PF1-29.png,PF1-29,Lista de alias (PF1-29),Captura de pantalla 2026-11-26 172259.png
+05_pfSense-1_parte-B/J_alias-y-reglas,031_menu-firewall-rules.png,,Menú Firewall > Rules,Captura de pantalla 2026-11-26 172644.png
+05_pfSense-1_parte-B/J_alias-y-reglas,032_usuarios-regla-1-dns.png,,USUARIOS regla 1: DNS,Captura de pantalla 2026-11-26 175244.png
+05_pfSense-1_parte-B/J_alias-y-reglas,033_usuarios-regla-2-ping-al-gateway.png,,USUARIOS regla 2: ping al gateway,Captura de pantalla 2026-11-26 175459.png
+05_pfSense-1_parte-B/J_alias-y-reglas,034_usuarios-regla-3-web-solo-hacia-internet.png,,USUARIOS regla 3: web solo hacia Internet,Captura de pantalla 2026-11-26 175818.png
+05_pfSense-1_parte-B/J_alias-y-reglas,035_usuarios-regla-3-con-error-de-alias-de-puertos.png,,USUARIOS regla 3 con error de alias de puertos,Captura de pantalla 2026-11-26 180002.png
+05_pfSense-1_parte-B/J_alias-y-reglas,036_usuarios-regla-4-bloqueo-con-registro.png,,USUARIOS regla 4: bloqueo con registro,Captura de pantalla 2026-11-26 180105.png
+05_pfSense-1_parte-B/J_alias-y-reglas,037_reglas-usuarios-primera-version.png,,Reglas USUARIOS: primera versión,Captura de pantalla 2026-11-26 180232.png
+05_pfSense-1_parte-B/J_alias-y-reglas,038_reglas-usuarios-dns-corregido-a-tcp-udp.png,,Reglas USUARIOS: DNS corregido a TCP/UDP,Captura de pantalla 2026-11-26 180344.png
+05_pfSense-1_parte-B/J_alias-y-reglas,039_reglas-usuarios-finales__PF1-31.png,PF1-31,Reglas USUARIOS finales (PF1-31),Captura de pantalla 2026-11-26 180438.png
+05_pfSense-1_parte-B/J_alias-y-reglas,040_usuarios-seleccionar-y-copy.png,,USUARIOS: seleccionar y Copy,Captura de pantalla 2026-11-26 180548.png
+05_pfSense-1_parte-B/J_alias-y-reglas,041_copiar-reglas-a-invitados.png,,Copiar reglas a INVITADOS,Captura de pantalla 2026-11-26 180627.png
+05_pfSense-1_parte-B/J_alias-y-reglas,042_reglas-invitados.png,,Reglas INVITADOS,Captura de pantalla 2026-11-26 180740.png
+05_pfSense-1_parte-B/J_alias-y-reglas,043_copiar-reglas-a-servidores.png,,Copiar reglas a SERVIDORES,Captura de pantalla 2026-11-26 180943.png
+05_pfSense-1_parte-B/J_alias-y-reglas,044_servidores-regla-ntp.png,,SERVIDORES: regla NTP,Captura de pantalla 2026-11-26 181128.png
+05_pfSense-1_parte-B/J_alias-y-reglas,045_reglas-servidores-con-ntp.png,,Reglas SERVIDORES con NTP,Captura de pantalla 2026-11-26 181337.png
+05_pfSense-1_parte-B/J_alias-y-reglas,046_reglas-servidores-finales__PF1-32.png,PF1-32,Reglas SERVIDORES finales (PF1-32),Captura de pantalla 2026-11-26 181412.png
+05_pfSense-1_parte-B/J_alias-y-reglas,047_copiar-reglas-a-dmz.png,,Copiar reglas a DMZ,Captura de pantalla 2026-11-26 181526.png
+05_pfSense-1_parte-B/J_alias-y-reglas,048_reglas-dmz__PF1-33.png,PF1-33,Reglas DMZ (PF1-33),Captura de pantalla 2026-11-26 181620.png
+05_pfSense-1_parte-B/J_alias-y-reglas,049_gestion-borrar-regla-ipv6.png,,GESTION: borrar regla IPv6,Captura de pantalla 2026-11-26 181707.png
+05_pfSense-1_parte-B/J_alias-y-reglas,050_reglas-gestion-finales__PF1-30.png,PF1-30,Reglas GESTION finales (PF1-30),Captura de pantalla 2026-11-26 181733.png
+05_pfSense-1_parte-B/J_alias-y-reglas,051_menu-status-system-logs.png,,Menú Status > System Logs,Captura de pantalla 2026-11-26 181825.png
+05_pfSense-1_parte-B/J_alias-y-reglas,052_log-firewall-default-blocks.png,,Log firewall default blocks,Captura de pantalla 2026-11-26 182031.png
+05_pfSense-1_parte-B/J_alias-y-reglas,053_pfSense-2_reglas-usuarios-sincronizadas__PF2-23.png,PF2-23,Reglas USUARIOS sincronizadas (PF2-23),Captura de pantalla 2026-11-26 182225.png
+05_pfSense-1_parte-B/J_alias-y-reglas,054_pfSense-2_reglas-dmz-sincronizadas.png,,Reglas DMZ sincronizadas,Captura de pantalla 2026-11-26 182232.png
+05_pfSense-1_parte-B/J_alias-y-reglas,055_pfSense-2_reglas-invitados-sincronizadas.png,,Reglas INVITADOS sincronizadas,Captura de pantalla 2026-11-26 182239.png
+05_pfSense-1_parte-B/J_alias-y-reglas,056_pfSense-2_reglas-servidores-sincronizadas.png,,Reglas SERVIDORES sincronizadas,Captura de pantalla 2026-11-26 182245.png
+05_pfSense-1_parte-B/J_alias-y-reglas,057_pfSense-2_dhcp-usuarios-sincronizado__PF2-24.png,PF2-24,DHCP USUARIOS sincronizado (PF2-24),Captura de pantalla 2026-11-26 182325.png
+05_pfSense-1_parte-B/K_respaldos-cifrados,058_menu-diagnostics-backup-restore.png,,Menú Diagnostics > Backup & Restore,Captura de pantalla 2026-11-26 182434.png
+05_pfSense-1_parte-B/K_respaldos-cifrados,059_respaldo-cifrado-de-pfsense-1__PF1-34.png,PF1-34,Respaldo cifrado de pfSense-1 (PF1-34),Captura de pantalla 2026-11-26 182519.png
+NO_SUBIR_capturas_con_datos_sensibles,(retirada),,Respaldo cifrado (zoom),Captura de pantalla 2026-11-26 182552.png
+05_pfSense-1_parte-B/K_respaldos-cifrados,060_pfSense-2_respaldo-cifrado-de-pfsense-2__PF2-25.png,PF2-25,Respaldo cifrado de pfSense-2 (PF2-25),Captura de pantalla 2026-11-26 182645.png

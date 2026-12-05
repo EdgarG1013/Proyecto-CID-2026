@@ -1,0 +1,457 @@
+﻿n_cronologico,carpeta,archivo,descripcion,archivo_original
+1,00_Host/A_ssh-config,001_crear-carpeta-.ssh-y-archivo-config-en-el-host-powershell.png,Crear carpeta .ssh y archivo config en el host (PowerShell),Captura de pantalla 2026-12-01 142606.png
+2,00_Host/A_ssh-config,002_archivo-.ssh-config-con-bastion-srv1-srv2-replica-dmz1-dmz2-y-gestion.png,"Archivo ~/.ssh/config con bastion, srv1, srv2, replica, dmz1, dmz2 y gestion",Captura de pantalla 2026-12-01 142634.png
+3,00_Host/A_ssh-config,003_bloc-de-notas-archivo-guardar-como.png,Bloc de notas: Archivo > Guardar como,Captura de pantalla 2026-12-01 142738.png
+4,00_Host/A_ssh-config,004_guardar-config-sin-extension-.txt-utf-8-incluye-pfsense1.png,"Guardar config sin extensión .txt (UTF-8), incluye pfsense1",Captura de pantalla 2026-12-01 144223.png
+5,00_Host/A_ssh-config,005_permisos-de-.ssh-con-icacls-solo-el-usuario.png,Permisos de .ssh con icacls (solo el usuario),Captura de pantalla 2026-12-01 144337.png
+6,01_SRV-1/A_crear-VM,001_vm-srv1-dns-mysql-ubuntu-64-bit-1048-mb.png,"VM Srv1 (DNS + MySQL): Ubuntu 64-bit, 1048 MB",Captura de pantalla 2026-12-01 163320.png
+7,01_SRV-1/A_crear-VM,002_adaptador-1-red-interna-srv20-intel-pro-1000-mt-permitir-todo.png,"Adaptador 1: red interna srv20, Intel PRO/1000 MT, Permitir todo",Captura de pantalla 2026-12-01 163516.png
+8,01_SRV-1/B_instalar-Ubuntu,003_red-ipv4-manual-10.10.20.10-24-gw-y-dns-10.10.20.1-dominio-tempest.lab.png,"Red IPv4 manual 10.10.20.10/24, gw y DNS 10.10.20.1, dominio tempest.lab",Captura de pantalla 2026-12-01 164121.png
+9,01_SRV-1/B_instalar-Ubuntu,004_enp0s3-static-10.10.20.10-24.png,enp0s3 static 10.10.20.10/24,Captura de pantalla 2026-12-01 164137.png
+10,01_SRV-1/B_instalar-Ubuntu,005_disco-completo-con-lvm-sin-luks.png,"Disco completo con LVM, sin LUKS",Captura de pantalla 2026-12-01 164239.png
+11,01_SRV-1/B_instalar-Ubuntu,006_perfil-administrador-srv1-sysadmin.png,"Perfil: Administrador, srv1, sysadmin",Captura de pantalla 2026-12-01 164349.png
+12,01_SRV-1/B_instalar-Ubuntu,007_instalar-servidor-openssh.png,Instalar servidor OpenSSH,Captura de pantalla 2026-12-01 164403.png
+13,01_SRV-1/C_red-y-endurecimiento,008_ip-br-a-ip-route-ping-al-gateway-y-curl-a-archive.ubuntu.com-200-ok.png,"ip -br a, ip route, ping al gateway y curl a archive.ubuntu.com (200 OK)",Captura de pantalla 2026-12-01 192515.png
+14,00_Host/B_bastion-ruta,006_bastion-admin-vlan40-ruta-10.10.0.0-16-via-10.10.40.1-en-etc-network-i.png,Bastión admin-vlan40: ruta 10.10.0.0/16 vía 10.10.40.1 en /etc/network/interfaces,Captura de pantalla 2026-12-01 203925.png
+15,00_Host/B_bastion-ruta,007_bastion-reinicio-de-networking-rtnetlink-file-exists-y-reboot.png,Bastión: reinicio de networking (RTNETLINK File exists) y reboot,Captura de pantalla 2026-12-01 204157.png
+16,01_SRV-1/C_red-y-endurecimiento,009_ssh-srv1-desde-el-host-por-el-bastion-proxyjump.png,ssh srv1 desde el host por el bastión (ProxyJump),Captura de pantalla 2026-12-01 204427.png
+17,01_SRV-1/C_red-y-endurecimiento,010_apt-update-y-full-upgrade.png,apt update y full-upgrade,Captura de pantalla 2026-12-01 204623.png
+18,01_SRV-1/C_red-y-endurecimiento,011_instalar-chrony-fail2ban-ufw-curl-vim-needrestart.png,"Instalar chrony, fail2ban, ufw, curl, vim, needrestart",Captura de pantalla 2026-12-01 211402.png
+19,01_SRV-1/C_red-y-endurecimiento,012_quitar-snapd.png,Quitar snapd,Captura de pantalla 2026-12-01 211619.png
+20,01_SRV-1/C_red-y-endurecimiento,013_zona-horaria-america-bogota.png,Zona horaria America/Bogota,Captura de pantalla 2026-12-01 211645.png
+21,01_SRV-1/C_red-y-endurecimiento,014_desactivar-cloud-init.png,Desactivar cloud-init,Captura de pantalla 2026-12-01 211729.png
+22,01_SRV-1/C_red-y-endurecimiento,015_ampliar-el-volumen-lvm-a-todo-el-disco-lvextend-r.png,Ampliar el volumen LVM a todo el disco (lvextend -r),Captura de pantalla 2026-12-01 211747.png
+23,01_SRV-1/C_red-y-endurecimiento,016_chrony-comentar-pool-y-usar-server-10.10.20.1.png,chrony: comentar pool y usar server 10.10.20.1,Captura de pantalla 2026-12-01 211820.png
+24,01_SRV-1/C_red-y-endurecimiento,017_sshd-config.d-10-tempest.conf-passwordauthentication-yes.png,sshd_config.d/10-tempest.conf (PasswordAuthentication yes),Captura de pantalla 2026-12-01 211904.png
+25,01_SRV-1/C_red-y-endurecimiento,018_sshd-t-y-reinicio-de-ssh.png,sshd -t y reinicio de ssh,Captura de pantalla 2026-12-01 211918.png
+26,01_SRV-1/C_red-y-endurecimiento,019_ufw-deny-incoming-ssh-solo-desde-10.10.40.0-24.png,"ufw: deny incoming, SSH solo desde 10.10.40.0/24",Captura de pantalla 2026-12-01 212001.png
+27,01_SRV-1/C_red-y-endurecimiento,020_sysctl-90-tempest.conf.png,sysctl 90-tempest.conf,Captura de pantalla 2026-12-01 212026.png
+28,01_SRV-1/C_red-y-endurecimiento,021_sysctl-system-aplicado.png,sysctl --system aplicado,Captura de pantalla 2026-12-01 212046.png
+29,01_SRV-1/C_red-y-endurecimiento,022_reinicio-de-srv-1.png,Reinicio de SRV-1,Captura de pantalla 2026-12-01 212104.png
+30,01_SRV-1/C_red-y-endurecimiento,023_chronyc-sources-gateway-y-ufw-status-verbose.png,chronyc sources (gateway) y ufw status verbose,Captura de pantalla 2026-12-01 212256.png
+31,01_SRV-1/C_red-y-endurecimiento,024_sshd-t-maxauthtries-permitrootlogin-allowusers.png,"sshd -T: maxauthtries, permitrootlogin, allowusers",Captura de pantalla 2026-12-01 212322.png
+32,01_SRV-1/C_red-y-endurecimiento,025_hostnamectl-ip-ruta-y-disco.png,"hostnamectl, ip, ruta y disco",Captura de pantalla 2026-12-01 212339.png
+33,02_SRV-2/A_crear-VM,001_vm-srv2-dns-2-mysql-replica-ubuntu-64-bit-1048-mb.png,"VM Srv2 (DNS 2 + MySQL réplica), Ubuntu 64-bit, 1048 MB",Captura de pantalla 2026-12-01 213249.png
+34,02_SRV-2/A_crear-VM,002_adaptador-1-red-interna-srv20-permitir-todo.png,"Adaptador 1: red interna srv20, Permitir todo",Captura de pantalla 2026-12-01 213300.png
+35,02_SRV-2/B_instalar-Ubuntu,003_red-ipv4-manual-10.10.20.11-24.png,Red IPv4 manual 10.10.20.11/24,Captura de pantalla 2026-12-01 213811.png
+36,02_SRV-2/B_instalar-Ubuntu,004_enp0s3-static-10.10.20.11-24.png,enp0s3 static 10.10.20.11/24,Captura de pantalla 2026-12-01 213824.png
+37,02_SRV-2/B_instalar-Ubuntu,005_disco-completo-con-lvm-sin-luks.png,"Disco completo con LVM, sin LUKS",Captura de pantalla 2026-12-01 213852.png
+38,02_SRV-2/B_instalar-Ubuntu,006_perfil-administrador-srv2-sysadmin.png,"Perfil: Administrador, srv2, sysadmin",Captura de pantalla 2026-12-01 213931.png
+39,02_SRV-2/B_instalar-Ubuntu,007_instalar-servidor-openssh.png,Instalar servidor OpenSSH,Captura de pantalla 2026-12-01 213941.png
+40,02_SRV-2/C_red-y-endurecimiento,008_ip-ruta-ping-al-gateway-y-a-srv-1-curl-a-archive.ubuntu.com.png,"ip, ruta, ping al gateway y a SRV-1, curl a archive.ubuntu.com",Captura de pantalla 2026-12-01 224201.png
+41,02_SRV-2/C_red-y-endurecimiento,009_primer-ssh-srv2-por-el-bastion-huella-aceptada.png,Primer ssh srv2 por el bastión (huella aceptada),Captura de pantalla 2026-12-01 224251.png
+42,02_SRV-2/C_red-y-endurecimiento,010_apt-update-y-full-upgrade.png,apt update y full-upgrade,Captura de pantalla 2026-12-01 224426.png
+43,02_SRV-2/C_red-y-endurecimiento,011_instalar-chrony-fail2ban-ufw-curl-vim-needrestart.png,"Instalar chrony, fail2ban, ufw, curl, vim, needrestart",Captura de pantalla 2026-12-01 225749.png
+44,02_SRV-2/C_red-y-endurecimiento,012_quitar-snapd.png,Quitar snapd,Captura de pantalla 2026-12-01 225815.png
+45,02_SRV-2/C_red-y-endurecimiento,013_zona-horaria-y-desactivar-cloud-init.png,Zona horaria y desactivar cloud-init,Captura de pantalla 2026-12-01 225839.png
+46,02_SRV-2/C_red-y-endurecimiento,014_ampliar-el-volumen-lvm.png,Ampliar el volumen LVM,Captura de pantalla 2026-12-01 225858.png
+47,02_SRV-2/C_red-y-endurecimiento,015_chrony-con-server-10.10.20.1.png,chrony con server 10.10.20.1,Captura de pantalla 2026-12-01 225933.png
+48,02_SRV-2/C_red-y-endurecimiento,016_sshd-config.d-10-tempest.conf-y-reinicio-de-ssh.png,sshd_config.d/10-tempest.conf y reinicio de ssh,Captura de pantalla 2026-12-01 230000.png
+49,02_SRV-2/C_red-y-endurecimiento,017_ufw-ssh-solo-desde-10.10.40.0-24.png,ufw: SSH solo desde 10.10.40.0/24,Captura de pantalla 2026-12-01 230035.png
+50,02_SRV-2/C_red-y-endurecimiento,018_sysctl-90-tempest.conf.png,sysctl 90-tempest.conf,Captura de pantalla 2026-12-01 230111.png
+51,02_SRV-2/C_red-y-endurecimiento,019_sysctl-system-aplicado.png,sysctl --system aplicado,Captura de pantalla 2026-12-01 230118.png
+52,02_SRV-2/C_red-y-endurecimiento,020_reinicio-de-srv-2.png,Reinicio de SRV-2,Captura de pantalla 2026-12-01 230135.png
+53,02_SRV-2/C_red-y-endurecimiento,021_chronyc-sources-y-ufw-status-verbose.png,chronyc sources y ufw status verbose,Captura de pantalla 2026-12-01 230313.png
+54,02_SRV-2/C_red-y-endurecimiento,022_sshd-t-maxauthtries-permitrootlogin-allowusers.png,"sshd -T: maxauthtries, permitrootlogin, allowusers",Captura de pantalla 2026-12-01 230333.png
+55,02_SRV-2/C_red-y-endurecimiento,023_hostnamectl-ip-ruta-y-disco.png,"hostnamectl, ip, ruta y disco",Captura de pantalla 2026-12-01 230346.png
+56,01_SRV-1/D_DNS-primario,026_instalar-bind9-bind9utils-y-dnsutils.png,"Instalar bind9, bind9utils y dnsutils",Captura de pantalla 2026-12-01 231304.png
+57,01_SRV-1/D_DNS-primario,027_crear-la-llave-tsig-xfer-key.png,Crear la llave TSIG xfer-key,Captura de pantalla 2026-12-01 231352.png
+58,01_SRV-1/D_DNS-primario,028_permisos-de-xfer.key-root-bind-640.png,Permisos de xfer.key (root:bind 640),Captura de pantalla 2026-12-01 231410.png
+59,01_SRV-1/D_DNS-primario,029_crear-var-log-named.png,Crear /var/log/named,Captura de pantalla 2026-12-01 231426.png
+60,01_SRV-1/D_DNS-primario,030_editar-named.conf.options.png,Editar named.conf.options,Captura de pantalla 2026-12-01 231459.png
+61,01_SRV-1/D_DNS-primario,031_named.conf.options-acl-internas-recursion-forwarders-y-log-de-consulta.png,"named.conf.options: ACL internas, recursión, forwarders y log de consultas",Captura de pantalla 2026-12-01 231624.png
+62,01_SRV-1/D_DNS-primario,032_editar-named.conf.local.png,Editar named.conf.local,Captura de pantalla 2026-12-01 231653.png
+63,01_SRV-1/D_DNS-primario,033_named.conf.local-zonas-tempest.lab-y-10.10.in-addr.arpa-con-tsig.png,named.conf.local: zonas tempest.lab y 10.10.in-addr.arpa con TSIG,Captura de pantalla 2026-12-01 231715.png
+64,01_SRV-1/D_DNS-primario,034_editar-la-zona-db.tempest.lab.png,Editar la zona db.tempest.lab,Captura de pantalla 2026-12-01 231800.png
+65,01_SRV-1/D_DNS-primario,035_zona-db.tempest.lab-falta-el-registro-a-de-bastion.png,Zona db.tempest.lab (falta el registro A de bastion),Captura de pantalla 2026-12-01 231938.png
+66,01_SRV-1/D_DNS-primario,036_editar-la-zona-inversa-db.10.10.png,Editar la zona inversa db.10.10,Captura de pantalla 2026-12-01 232009.png
+67,01_SRV-1/D_DNS-primario,037_zona-inversa-db.10.10.png,Zona inversa db.10.10,Captura de pantalla 2026-12-01 232027.png
+68,01_SRV-1/D_DNS-primario,038_dueno-bind-de-los-archivos-de-zona.png,Dueño bind de los archivos de zona,Captura de pantalla 2026-12-01 232050.png
+69,01_SRV-1/D_DNS-primario,039_named-checkconf-y-named-checkzone-de-las-dos-zonas-ok.png,named-checkconf y named-checkzone de las dos zonas (OK),Captura de pantalla 2026-12-01 232109.png
+70,01_SRV-1/D_DNS-primario,040_ufw-dns-desde-10.10.0.0-16.png,ufw: DNS desde 10.10.0.0/16,Captura de pantalla 2026-12-01 232129.png
+71,01_SRV-1/D_DNS-primario,041_reiniciar-y-habilitar-named.png,Reiniciar y habilitar named,Captura de pantalla 2026-12-01 232150.png
+72,01_SRV-1/D_DNS-primario,042_systemctl-status-bind9-zonas-cargadas-y-notificaciones-enviadas.png,systemctl status bind9: zonas cargadas y notificaciones enviadas,Captura de pantalla 2026-12-01 232215.png
+73,01_SRV-1/D_DNS-primario,043_dig-portal.tempest.lab-y-consulta-inversa-de-truenas.png,dig portal.tempest.lab y consulta inversa de truenas,Captura de pantalla 2026-12-01 232242.png
+74,01_SRV-1/D_DNS-primario,044_copia-temporal-de-xfer.key-al-home-para-pasarla-a-srv-2.png,Copia temporal de xfer.key al home para pasarla a SRV-2,Captura de pantalla 2026-12-01 232625.png
+75,02_SRV-2/D_DNS-secundario,024_scp-de-xfer.key-de-srv-1-al-host-y-a-srv-2-borrado-del-host.png,scp de xfer.key de SRV-1 al host y a SRV-2; borrado del host,Captura de pantalla 2026-12-01 232928.png
+76,01_SRV-1/D_DNS-primario,045_borrar-la-copia-temporal-de-xfer.key.png,Borrar la copia temporal de xfer.key,Captura de pantalla 2026-12-01 233048.png
+77,02_SRV-2/D_DNS-secundario,025_instalar-bind9-bind9utils-y-dnsutils.png,"Instalar bind9, bind9utils y dnsutils",Captura de pantalla 2026-12-01 233118.png
+78,02_SRV-2/D_DNS-secundario,026_mover-xfer.key-a-etc-bind-con-permisos-root-bind-640.png,Mover xfer.key a /etc/bind con permisos root:bind 640,Captura de pantalla 2026-12-01 233147.png
+79,02_SRV-2/D_DNS-secundario,027_crear-var-log-named.png,Crear /var/log/named,Captura de pantalla 2026-12-01 233203.png
+80,02_SRV-2/D_DNS-secundario,028_editar-named.conf.options.png,Editar named.conf.options,Captura de pantalla 2026-12-01 233241.png
+81,02_SRV-2/D_DNS-secundario,029_named.conf.options-con-listen-on-10.10.20.11.png,named.conf.options con listen-on 10.10.20.11,Captura de pantalla 2026-12-01 233423.png
+82,02_SRV-2/D_DNS-secundario,030_editar-named.conf.local.png,Editar named.conf.local,Captura de pantalla 2026-12-01 233453.png
+83,02_SRV-2/D_DNS-secundario,031_named.conf.local-zonas-slave-con-server-y-llave-tsig.png,named.conf.local: zonas slave con server y llave TSIG,Captura de pantalla 2026-12-01 233521.png
+84,02_SRV-2/D_DNS-secundario,032_named-checkconf-y-ufw-dns-desde-10.10.0.0-16.png,named-checkconf y ufw DNS desde 10.10.0.0/16,Captura de pantalla 2026-12-01 233617.png
+85,02_SRV-2/D_DNS-secundario,033_reiniciar-y-habilitar-named.png,Reiniciar y habilitar named,Captura de pantalla 2026-12-01 233635.png
+86,02_SRV-2/D_DNS-secundario,034_journalctl-transferencia-de-las-dos-zonas-con-tsig-success.png,journalctl: transferencia de las dos zonas con TSIG (success),Captura de pantalla 2026-12-01 233657.png
+87,02_SRV-2/D_DNS-secundario,035_dig-10.10.20.11-portal.tempest.lab.png,dig @10.10.20.11 portal.tempest.lab,Captura de pantalla 2026-12-01 233715.png
+88,02_SRV-2/D_DNS-secundario,036_axfr-sin-llave-rechazado-transfer-failed.png,AXFR sin llave rechazado (Transfer failed),Captura de pantalla 2026-12-01 233739.png
+89,02_SRV-2/D_DNS-secundario,037_axfr-con-llave-aceptado-zona-con-bastion.png,AXFR con llave aceptado (zona con bastion),Captura de pantalla 2026-12-01 233756.png
+90,03_pfSense/A_DNS-overrides,001_dashboard-pfsense-1-services-dns-resolver.png,Dashboard pfSense-1: Services > DNS Resolver,Captura de pantalla 2026-12-01 234007.png
+91,03_pfSense/A_DNS-overrides,002_dns-resolver-seccion-domain-overrides-add.png,DNS Resolver: sección Domain Overrides > Add,Captura de pantalla 2026-12-01 234118.png
+92,03_pfSense/A_DNS-overrides,003_override-tempest.lab-10.10.20.10-primario-srv-1.png,Override tempest.lab > 10.10.20.10 (primario SRV-1),Captura de pantalla 2026-12-01 234222.png
+93,03_pfSense/A_DNS-overrides,004_override-tempest.lab-10.10.20.11-secundario-srv-2.png,Override tempest.lab > 10.10.20.11 (secundario SRV-2),Captura de pantalla 2026-12-01 234300.png
+94,03_pfSense/A_DNS-overrides,005_override-10.10.in-addr.arpa-10.10.20.10.png,Override 10.10.in-addr.arpa > 10.10.20.10,Captura de pantalla 2026-12-01 234340.png
+95,03_pfSense/A_DNS-overrides,006_override-10.10.in-addr.arpa-10.10.20.11.png,Override 10.10.in-addr.arpa > 10.10.20.11,Captura de pantalla 2026-12-01 234413.png
+96,03_pfSense/A_DNS-overrides,007_apply-changes-del-dns-resolver.png,Apply Changes del DNS Resolver,Captura de pantalla 2026-12-01 234421.png
+97,01_SRV-1/E_pruebas-DNS,046_dig-portal-por-pfsense-por-srv-1-y-por-srv-2-desde-srv-1.png,"dig portal por pfSense, por SRV-1 y por SRV-2 (desde SRV-1)",Captura de pantalla 2026-12-01 235139.png
+98,02_SRV-2/E_pruebas-DNS,038_dig-portal-por-pfsense-por-srv-1-y-por-srv-2-desde-srv-2.png,"dig portal por pfSense, por SRV-1 y por SRV-2 (desde SRV-2)",Captura de pantalla 2026-12-01 235144.png
+100,01_SRV-1/E_pruebas-DNS,047_named-detenido-en-srv-1-y-la-resolucion-sigue-por-srv-2.png,named detenido en SRV-1 y la resolución sigue por SRV-2,Captura de pantalla 2026-12-01 235321.png
+101,03_pfSense/B_CA-y-certificados,008_menu-system-certificates.png,Menú System > Certificates,Captura de pantalla 2026-12-02 000102.png
+102,03_pfSense/B_CA-y-certificados,009_crear-la-ca-interna-tempest-ca-rsa-4096-sha256-3650-dias.png,"Crear la CA interna Tempest-CA (RSA 4096, SHA256, 3650 días)",Captura de pantalla 2026-12-02 000345.png
+103,03_pfSense/B_CA-y-certificados,010_pestana-certificates-add-sign.png,Pestaña Certificates > Add/Sign,Captura de pantalla 2026-12-02 000546.png
+104,03_pfSense/B_CA-y-certificados,011_certificado-db-db.tempest.lab-san-srv1-srv2-e-ip.png,"Certificado db (db.tempest.lab, SAN srv1, srv2 e IP)",Captura de pantalla 2026-12-02 000816.png
+105,03_pfSense/B_CA-y-certificados,012_certificado-portal-portal.tempest.lab-ip-10.10.30.100.png,"Certificado portal (portal.tempest.lab, IP 10.10.30.100)",Captura de pantalla 2026-12-02 001936.png
+107,03_pfSense/B_CA-y-certificados,013_certificado-mail-mail1.tempest.lab-san-fqdn-mail2.tempest.lab.png,"Certificado mail (mail1.tempest.lab, SAN FQDN mail2.tempest.lab)",Captura de pantalla 2026-12-02 002043.png
+108,03_pfSense/B_CA-y-certificados,014_certificado-truenas-truenas.tempest.lab-ip-10.10.20.30.png,"Certificado truenas (truenas.tempest.lab, IP 10.10.20.30)",Captura de pantalla 2026-12-02 002124.png
+109,03_pfSense/B_CA-y-certificados,015_certificado-gestion-gestion.tempest.lab-ip-10.10.40.10.png,"Certificado gestion (gestion.tempest.lab, IP 10.10.40.10)",Captura de pantalla 2026-12-02 002205.png
+111,03_pfSense/B_CA-y-certificados,016_lista-de-los-5-certificados-con-los-botones-de-exportar-senalados.png,Lista de los 5 certificados con los botones de exportar señalados,Captura de pantalla 2026-12-02 002411.png
+112,03_pfSense/B_CA-y-certificados,017_exportar-el-certificado-de-la-ca.png,Exportar el certificado de la CA,Captura de pantalla 2026-12-02 002641.png
+113,03_pfSense/C_repartir-certificados,018_scp-de-tempest-ca.crt-db.crt-y-db.key-a-srv-1-y-srv-2.png,"scp de Tempest-CA.crt, db.crt y db.key a SRV-1 y SRV-2",Captura de pantalla 2026-12-02 003851.png
+114,01_SRV-1/F_MySQL-primario,048_ca-instalada-como-confiable-y-san-del-certificado-db.png,CA instalada como confiable y SAN del certificado db,Captura de pantalla 2026-12-02 004045.png
+115,02_SRV-2/F_MySQL-replica,039_ca-instalada-como-confiable-y-san-del-certificado-db.png,CA instalada como confiable y SAN del certificado db,Captura de pantalla 2026-12-02 004112.png
+116,01_SRV-1/F_MySQL-primario,049_instalar-mysql-server.png,Instalar mysql-server,Captura de pantalla 2026-12-02 004153.png
+117,02_SRV-2/F_MySQL-replica,040_instalar-mysql-server.png,Instalar mysql-server,Captura de pantalla 2026-12-02 004742.png
+118,01_SRV-1/F_MySQL-primario,050_mysql-secure-installation-validacion-medium-quitar-anonimos.png,"mysql_secure_installation (validación MEDIUM, quitar anónimos)",Captura de pantalla 2026-12-02 005610.png
+119,01_SRV-1/F_MySQL-primario,051_mysql-secure-installation-sin-root-remoto-sin-bd-test-all-done.png,"mysql_secure_installation: sin root remoto, sin BD test (All done)",Captura de pantalla 2026-12-02 005619.png
+120,02_SRV-2/F_MySQL-replica,041_mysql-secure-installation-validacion-medium-quitar-anonimos.png,"mysql_secure_installation (validación MEDIUM, quitar anónimos)",Captura de pantalla 2026-12-02 005706.png
+121,02_SRV-2/F_MySQL-replica,042_mysql-secure-installation-sin-root-remoto-sin-bd-test-all-done.png,"mysql_secure_installation: sin root remoto, sin BD test (All done)",Captura de pantalla 2026-12-02 005716.png
+122,01_SRV-1/F_MySQL-primario,052_detener-mysql-antes-de-configurar.png,Detener MySQL antes de configurar,Captura de pantalla 2026-12-02 005759.png
+123,02_SRV-2/F_MySQL-replica,043_detener-mysql-antes-de-configurar.png,Detener MySQL antes de configurar,Captura de pantalla 2026-12-02 005805.png
+124,01_SRV-1/F_MySQL-primario,053_carpetas-keyring-y-tls-copia-de-certificados-chown-falla-el-comodin-no.png,"Carpetas keyring y tls, copia de certificados (chown falla: el comodín no se expande)",Captura de pantalla 2026-12-02 005932.png
+125,02_SRV-2/F_MySQL-replica,044_carpetas-keyring-y-tls-copia-de-certificados-chown-falla-el-comodin-no.png,"Carpetas keyring y tls, copia de certificados (chown falla: el comodín no se expande)",Captura de pantalla 2026-12-02 010030.png
+126,01_SRV-1/F_MySQL-primario,054_editar-zz-tempest.cnf.png,Editar zz-tempest.cnf,Captura de pantalla 2026-12-02 010100.png
+127,01_SRV-1/F_MySQL-primario,055_zz-tempest.cnf-del-primario-keyring-gtid-cifrado-tls-y-semisincrona.png,"zz-tempest.cnf del primario: keyring, GTID, cifrado, TLS y semisíncrona",Captura de pantalla 2026-12-02 010121.png
+128,02_SRV-2/F_MySQL-replica,045_editar-zz-tempest.cnf.png,Editar zz-tempest.cnf,Captura de pantalla 2026-12-02 010143.png
+129,02_SRV-2/F_MySQL-replica,046_zz-tempest.cnf-de-la-replica-read-only-y-semisync-replica.png,zz-tempest.cnf de la réplica: read_only y semisync_replica,Captura de pantalla 2026-12-02 010348.png
+130,01_SRV-1/F_MySQL-primario,056_mysql-iniciado-active-running.png,MySQL iniciado (active running),Captura de pantalla 2026-12-02 010518.png
+131,02_SRV-2/F_MySQL-replica,047_mysql-iniciado-active-running.png,MySQL iniciado (active running),Captura de pantalla 2026-12-02 010627.png
+132,01_SRV-1/F_MySQL-primario,057_plugins-keyring-file-y-rpl-semi-sync-source-active.png,Plugins keyring_file y rpl_semi_sync_source ACTIVE,Captura de pantalla 2026-12-02 010646.png
+133,02_SRV-2/F_MySQL-replica,048_plugins-keyring-file-y-rpl-semi-sync-replica-active.png,Plugins keyring_file y rpl_semi_sync_replica ACTIVE,Captura de pantalla 2026-12-02 010659.png
+134,01_SRV-1/G_MySQL-usuarios,058_entrar-a-mysql-8.0.42-y-reset-master.png,Entrar a MySQL 8.0.42 y RESET MASTER,Captura de pantalla 2026-12-02 010818.png
+136,01_SRV-1/G_MySQL-usuarios,059_usuarios-repl-y-app-clave-visible-bd-facturacion-y-permisos.png,"Usuarios repl y app (clave visible), BD facturacion y permisos",Captura de pantalla 2026-12-02 011303.png
+137,01_SRV-1/G_MySQL-usuarios,060_usuarios-respaldo-nagios-y-dba-clave-visible.png,"Usuarios respaldo, nagios y dba (clave visible)",Captura de pantalla 2026-12-02 011453.png
+138,01_SRV-1/G_MySQL-usuarios,061_tabla-facturas-cifrada-y-dos-registros-de-prueba.png,Tabla facturas cifrada y dos registros de prueba,Captura de pantalla 2026-12-02 011542.png
+139,01_SRV-1/G_MySQL-usuarios,062_ufw-3306-desde-srv-2-dmz-y-gestion.png,"ufw: 3306 desde SRV-2, DMZ y gestión",Captura de pantalla 2026-12-02 011619.png
+140,02_SRV-2/G_MySQL-replicacion,049_reset-master-en-la-replica-con-super-read-only.png,RESET MASTER en la réplica con super_read_only,Captura de pantalla 2026-12-02 011728.png
+141,02_SRV-2/G_MySQL-replicacion,050_change-replication-source-contrasena-escrita-como-el-marcador-clave-re.png,CHANGE REPLICATION SOURCE (contraseña escrita como el marcador <clave-repl>) y START REPLICA,Captura de pantalla 2026-12-02 011828.png
+142,02_SRV-2/G_MySQL-replicacion,051_show-replica-status-conectando-con-last-io-error-y-sin-gtid-recibidos.png,"SHOW REPLICA STATUS: conectando, con Last_IO_Error y sin GTID recibidos",Captura de pantalla 2026-12-02 011836.png
+143,02_SRV-2/G_MySQL-replicacion,052_ufw-3306-desde-srv-1-dmz-y-gestion.png,"ufw: 3306 desde SRV-1, DMZ y gestión",Captura de pantalla 2026-12-02 012350.png
+144,01_SRV-1/H_MySQL-replicacion,063_rpl-semi-sync-source-status-on.png,Rpl_semi_sync_source_status ON,Captura de pantalla 2026-12-02 012452.png
+145,02_SRV-2/G_MySQL-replicacion,053_rpl-semi-sync-replica-status-on.png,Rpl_semi_sync_replica_status ON,Captura de pantalla 2026-12-02 012500.png
+146,01_SRV-1/I_pruebas-BD,064_strings-sin-texto-legible-y-tabla-con-encryption-y.png,strings sin texto legible y tabla con ENCRYPTION='Y',Captura de pantalla 2026-12-02 012741.png
+147,02_SRV-2/H_pruebas-BD,054_strings-sin-texto-legible-y-tabla-replicada-con-encryption-y.png,strings sin texto legible y tabla replicada con ENCRYPTION='Y',Captura de pantalla 2026-12-02 012749.png
+148,01_SRV-1/I_pruebas-BD,065_insert-de-prueba-en-el-primario.png,INSERT de prueba en el primario,Captura de pantalla 2026-12-02 012816.png
+149,02_SRV-2/H_pruebas-BD,055_el-registro-prueba-replica-aparece-en-srv-2.png,El registro 'Prueba réplica' aparece en SRV-2,Captura de pantalla 2026-12-02 012832.png
+150,01_SRV-1/I_pruebas-BD,066_checksum-table-en-srv-1-3559038259.png,CHECKSUM TABLE en SRV-1 (3559038259),Captura de pantalla 2026-12-02 012906.png
+151,02_SRV-2/H_pruebas-BD,056_checksum-table-en-srv-2-igual-3559038259.png,CHECKSUM TABLE en SRV-2 igual (3559038259),Captura de pantalla 2026-12-02 012912.png
+152,04_TrueNAS/A_crear-VM,001_vm-truenas-tipo-other-64-bit-4048-mb.png,"VM TrueNAS: tipo Other 64-bit, 4048 MB",Captura de pantalla 2026-12-02 083630.png
+153,04_TrueNAS/A_crear-VM,002_sistema-i-o-apic-y-efi-activados.png,Sistema: I/O APIC y EFI activados,Captura de pantalla 2026-12-02 083706.png
+154,04_TrueNAS/A_crear-VM,003_agregar-controlador-ahci-sata.png,Agregar controlador AHCI (SATA),Captura de pantalla 2026-12-02 083743.png
+155,04_TrueNAS/A_crear-VM,004_crear-discos-de-datos-de-50-gb.png,Crear discos de datos de 50 GB,Captura de pantalla 2026-12-02 083850.png
+156,04_TrueNAS/A_crear-VM,005_controlador-ahci-con-truenas-1-a-truenas-4-e-iso-truenas-scale-25.10.3.png,Controlador AHCI con Truenas_1 a Truenas_4 e ISO TrueNAS-SCALE-25.10.3.1,Captura de pantalla 2026-12-02 083941.png
+157,04_TrueNAS/A_crear-VM,006_adaptador-1-red-interna-srv20-permitir-todo.png,"Adaptador 1: red interna srv20, Permitir todo",Captura de pantalla 2026-12-02 084006.png
+158,04_TrueNAS/A_crear-VM,007_truenas-3-conectable-en-caliente-para-simular-la-falla.png,Truenas_3 conectable en caliente (para simular la falla),Captura de pantalla 2026-12-02 084246.png
+159,04_TrueNAS/B_instalar,008_grub-start-truenas-scale-installation.png,GRUB: Start TrueNAS SCALE Installation,Captura de pantalla 2026-12-02 084444.png
+160,04_TrueNAS/B_instalar,009_console-setup-25.10.3.1-install-upgrade.png,Console Setup 25.10.3.1: Install/Upgrade,Captura de pantalla 2026-12-02 084702.png
+161,04_TrueNAS/B_instalar,010_destino-disco-sda.png,Destino: disco sda,Captura de pantalla 2026-12-02 084721.png
+162,04_TrueNAS/B_instalar,011_autenticacion-web-usuario-truenas-admin.png,Autenticación web: usuario truenas_admin,Captura de pantalla 2026-12-02 084747.png
+163,04_TrueNAS/B_instalar,012_contrasena-de-truenas-admin.png,Contraseña de truenas_admin,Captura de pantalla 2026-12-02 084808.png
+164,04_TrueNAS/B_instalar,013_progreso-de-la-instalacion.png,Progreso de la instalación,Captura de pantalla 2026-12-02 085453.png
+165,04_TrueNAS/B_instalar,014_instalacion-exitosa-en-sda.png,Instalación exitosa en sda,Captura de pantalla 2026-12-02 085554.png
+166,04_TrueNAS/B_instalar,015_reiniciar-el-sistema.png,Reiniciar el sistema,Captura de pantalla 2026-12-02 085610.png
+167,04_TrueNAS/C_red,016_menu-de-consola-1-configure-network-interfaces.png,Menú de consola: 1) Configure network interfaces,Captura de pantalla 2026-12-02 090201.png
+168,04_TrueNAS/C_red,017_interfaz-enp0s3-sin-ip.png,Interfaz enp0s3 sin IP,Captura de pantalla 2026-12-02 090237.png
+169,04_TrueNAS/C_red,018_alias-10.10.20.30-24.png,Alias 10.10.20.30/24,Captura de pantalla 2026-12-02 090357.png
+170,04_TrueNAS/C_red,019_enp0s3-sin-dhcp-con-alias-10.10.20.30-24.png,enp0s3 sin DHCP con alias 10.10.20.30/24,Captura de pantalla 2026-12-02 090429.png
+171,04_TrueNAS/C_red,020_cambios-pendientes-aplicar-con-a.png,Cambios pendientes: aplicar con a,Captura de pantalla 2026-12-02 090442.png
+172,04_TrueNAS/C_red,021_enp0s3-con-10.10.20.30-24-aplicado.png,enp0s3 con 10.10.20.30/24 aplicado,Captura de pantalla 2026-12-02 090500.png
+173,04_TrueNAS/C_red,022_menu-de-consola-2-configure-network-settings.png,Menú de consola: 2) Configure network settings,Captura de pantalla 2026-12-02 090522.png
+174,04_TrueNAS/C_red,023_hostname-truenas-dominio-tempest.lab-gateway-y-dns-10.10.20.1.png,"hostname truenas, dominio tempest.lab, gateway y DNS 10.10.20.1",Captura de pantalla 2026-12-02 090647.png
+175,04_TrueNAS/C_red,024_interfaz-web-en-http-s-10.10.20.30.png,Interfaz web en http(s)://10.10.20.30,Captura de pantalla 2026-12-02 090710.png
+176,04_TrueNAS/D_pool-y-SMB,025_inicio-de-sesion-web-por-el-tunel-127.0.0.1-8444.png,Inicio de sesión web por el túnel (127.0.0.1:8444),Captura de pantalla 2026-12-02 091556.png
+177,04_TrueNAS/D_pool-y-SMB,026_dashboard-truenas-25.10.3.1-ip-10.10.20.30.png,"Dashboard: TrueNAS 25.10.3.1, IP 10.10.20.30",Captura de pantalla 2026-12-02 093810.png
+178,04_TrueNAS/D_pool-y-SMB,027_storage-create-pool.png,Storage: Create Pool,Captura de pantalla 2026-12-02 094259.png
+179,04_TrueNAS/D_pool-y-SMB,028_pool-tanque-con-cifrado-aes-256-gcm.png,Pool tanque con cifrado AES-256-GCM,Captura de pantalla 2026-12-02 094404.png
+180,04_TrueNAS/D_pool-y-SMB,029_data-raidz1-de-3-discos-de-50-gib.png,Data: RAIDZ1 de 3 discos de 50 GiB,Captura de pantalla 2026-12-02 094448.png
+181,04_TrueNAS/D_pool-y-SMB,030_spare-1-disco-de-50-gib.png,Spare: 1 disco de 50 GiB,Captura de pantalla 2026-12-02 094511.png
+182,04_TrueNAS/D_pool-y-SMB,031_revision-raidz1-3-discos-1-repuesto-100-gib.png,"Revisión: RAIDZ1 3 discos + 1 repuesto, 100 GiB",Captura de pantalla 2026-12-02 094554.png
+183,04_TrueNAS/D_pool-y-SMB,032_aviso-descargar-la-llave-de-cifrado-del-pool.png,Aviso: descargar la llave de cifrado del pool,Captura de pantalla 2026-12-02 094625.png
+184,04_TrueNAS/D_pool-y-SMB,033_pool-tanque-creado-raidz1-spare-sano-scrub-los-domingos.png,"Pool tanque creado: RAIDZ1 + spare, sano, scrub los domingos",Captura de pantalla 2026-12-02 094659.png
+185,04_TrueNAS/D_pool-y-SMB,034_datasets-add-dataset-sobre-tanque.png,Datasets: Add Dataset sobre tanque,Captura de pantalla 2026-12-02 100730.png
+186,04_TrueNAS/D_pool-y-SMB,035_dataset-compartido-con-preset-smb-y-recurso-smb.png,Dataset compartido con preset SMB y recurso SMB,Captura de pantalla 2026-12-02 100839.png
+187,04_TrueNAS/D_pool-y-SMB,036_iniciar-el-servicio-smb-automaticamente.png,Iniciar el servicio SMB automáticamente,Captura de pantalla 2026-12-02 100855.png
+188,04_TrueNAS/D_pool-y-SMB,037_credentials-users.png,Credentials > Users,Captura de pantalla 2026-12-02 100926.png
+189,04_TrueNAS/D_pool-y-SMB,038_usuario-edgar-con-acceso-smb.png,Usuario edgar con acceso SMB,Captura de pantalla 2026-12-02 101041.png
+190,04_TrueNAS/D_pool-y-SMB,039_usuario-johnny-con-acceso-smb.png,Usuario johnny con acceso SMB,Captura de pantalla 2026-12-02 101259.png
+191,04_TrueNAS/D_pool-y-SMB,040_usuario-farid-con-acceso-smb.png,Usuario farid con acceso SMB,Captura de pantalla 2026-12-02 101406.png
+192,04_TrueNAS/D_pool-y-SMB,041_shares-recurso-smb-compartido-activo-running.png,Shares: recurso SMB compartido activo (RUNNING),Captura de pantalla 2026-12-02 101804.png
+193,04_TrueNAS/D_pool-y-SMB,042_system-services.png,System > Services,Captura de pantalla 2026-12-02 101827.png
+194,04_TrueNAS/D_pool-y-SMB,043_services-smb-en-ejecucion-e-inicio-automatico.png,Services: SMB en ejecución e inicio automático,Captura de pantalla 2026-12-02 101852.png
+195,04_TrueNAS/E_certificado-snapshots,044_credentials-certificates.png,Credentials > Certificates,Captura de pantalla 2026-12-02 102005.png
+196,04_TrueNAS/E_certificado-snapshots,045_certificados-solo-truenas-default-import.png,Certificados: solo truenas_default (Import),Captura de pantalla 2026-12-02 102240.png
+197,04_TrueNAS/E_certificado-snapshots,046_import-certificate-nombre-truenas-se-pega-truenas.crt-firmado-por-temp.png,"Import Certificate: nombre truenas, se pega truenas.crt firmado por Tempest-CA",Captura de pantalla 2026-12-02 102742.png
+198,04_TrueNAS/E_certificado-snapshots,047_import-certificate-se-pega-la-llave-privada-truenas.key.png,Import Certificate: se pega la llave privada truenas.key,Captura de pantalla 2026-12-02 102832.png
+199,04_TrueNAS/E_certificado-snapshots,048_certificado-truenas-importado-cn-truenas.tempest.lab-san-10.10.20.30-v.png,"Certificado truenas importado (CN truenas.tempest.lab, SAN 10.10.20.30, vence 2028-01-03)",Captura de pantalla 2026-12-02 102900.png
+200,04_TrueNAS/E_certificado-snapshots,049_system-general-settings.png,System > General Settings,Captura de pantalla 2026-12-02 102955.png
+201,04_TrueNAS/E_certificado-snapshots,050_general-settings-gui-usaba-truenas-default.png,General Settings: GUI usaba truenas_default,Captura de pantalla 2026-12-02 103019.png
+202,04_TrueNAS/E_certificado-snapshots,051_gui-settings-certificado-truenas-redireccion-http-a-https.png,GUI Settings: certificado truenas + redirección HTTP a HTTPS,Captura de pantalla 2026-12-02 103127.png
+203,04_TrueNAS/E_certificado-snapshots,052_confirmar-reinicio-del-servicio-web.png,Confirmar reinicio del servicio web,Captura de pantalla 2026-12-02 103211.png
+204,00_Host/C_confianza-CA,008_descargas-del-host-certificados-y-llaves-de-la-ca-abrir-tempest-ca.crt.png,Descargas del host: certificados y llaves de la CA; abrir Tempest-CA.crt,Captura de pantalla 2026-12-02 103417.png
+205,00_Host/C_confianza-CA,009_certificado-tempest-root-ca-valido-2026-2036-instalar-certificado.png,Certificado Tempest Root CA (válido 2026-2036): Instalar certificado,Captura de pantalla 2026-12-02 103500.png
+206,00_Host/C_confianza-CA,010_asistente-de-importacion-usuario-actual.png,Asistente de importación: usuario actual,Captura de pantalla 2026-12-02 103513.png
+207,00_Host/C_confianza-CA,011_almacen-entidades-de-certificacion-raiz-de-confianza.png,Almacén: Entidades de certificación raíz de confianza,Captura de pantalla 2026-12-02 103541.png
+208,00_Host/C_confianza-CA,012_finalizar-la-importacion-de-la-ca-raiz.png,Finalizar la importación de la CA raíz,Captura de pantalla 2026-12-02 103617.png
+209,00_Host/C_confianza-CA,013_abrir-c-windows-system32-drivers-etc-hosts.png,Abrir C:\Windows\System32\drivers\etc\hosts,Captura de pantalla 2026-12-02 103721.png
+210,00_Host/C_confianza-CA,014_abrir-hosts-con-bloc-de-notas.png,Abrir hosts con Bloc de notas,Captura de pantalla 2026-12-02 103740.png
+211,00_Host/C_confianza-CA,015_hosts-127.0.0.1-truenas.tempest.lab.png,hosts: 127.0.0.1 truenas.tempest.lab,Captura de pantalla 2026-12-02 103844.png
+213,00_Host/C_confianza-CA,016_https-truenas.tempest.lab-8444-con-candado-conexion-segura.png,https://truenas.tempest.lab:8444 con candado: conexión segura,Captura de pantalla 2026-12-02 104604.png
+214,04_TrueNAS/E_certificado-snapshots,053_storage-dashboard-tanque-sano-scrub-programado-domingo-00-00.png,"Storage Dashboard: tanque sano, scrub programado domingo 00:00",Captura de pantalla 2026-12-02 105927.png
+215,04_TrueNAS/E_certificado-snapshots,054_configure-scheduled-scrub-domingos-umbral-7-dias.png,"Configure Scheduled Scrub: domingos, umbral 7 días",Captura de pantalla 2026-12-02 105955.png
+216,04_TrueNAS/E_certificado-snapshots,055_data-protection-periodic-snapshot-tasks-add.png,Data Protection > Periodic Snapshot Tasks > Add,Captura de pantalla 2026-12-02 110036.png
+217,04_TrueNAS/E_certificado-snapshots,056_snapshot-cada-hora-de-tanque-compartido-recursivo-retencion-2-semanas.png,"Snapshot cada hora de tanque/compartido, recursivo, retención 2 semanas",Captura de pantalla 2026-12-02 110226.png
+218,05_Replica-ZFS/A_crear-VM,001_vm-replica-zfs-debian-64-bit-1048-mb.png,"VM Replica (ZFS): Debian 64-bit, 1048 MB",Captura de pantalla 2026-12-02 115926.png
+219,05_Replica-ZFS/A_crear-VM,002_almacenamiento-iso-debian-13-netinst-2-discos-sata.png,Almacenamiento: ISO Debian 13 netinst + 2 discos SATA,Captura de pantalla 2026-12-02 115938.png
+220,05_Replica-ZFS/A_crear-VM,003_red-red-interna-srv20.png,Red: red interna srv20,Captura de pantalla 2026-12-02 115947.png
+221,05_Replica-ZFS/B_instalar-Debian,004_menu-del-instalador-debian-13-install.png,Menú del instalador Debian 13: Install,Captura de pantalla 2026-12-02 120038.png
+222,05_Replica-ZFS/B_instalar-Debian,005_idioma-espanol.png,Idioma español,Captura de pantalla 2026-12-02 120104.png
+223,05_Replica-ZFS/B_instalar-Debian,006_ubicacion-colombia.png,Ubicación Colombia,Captura de pantalla 2026-12-02 120117.png
+224,05_Replica-ZFS/B_instalar-Debian,007_teclado-latinoamericano.png,Teclado latinoamericano,Captura de pantalla 2026-12-02 120131.png
+225,05_Replica-ZFS/B_instalar-Debian,008_configurar-la-red-manualmente.png,Configurar la red manualmente,Captura de pantalla 2026-12-02 120334.png
+226,05_Replica-ZFS/B_instalar-Debian,009_ip-10.10.20.31-24.png,IP 10.10.20.31/24,Captura de pantalla 2026-12-02 120432.png
+227,05_Replica-ZFS/B_instalar-Debian,010_pasarela-10.10.20.1.png,Pasarela 10.10.20.1,Captura de pantalla 2026-12-02 120504.png
+228,05_Replica-ZFS/B_instalar-Debian,011_dns-10.10.20.1.png,DNS 10.10.20.1,Captura de pantalla 2026-12-02 120533.png
+229,05_Replica-ZFS/B_instalar-Debian,012_nombre-de-la-maquina-replica.png,Nombre de la máquina: replica,Captura de pantalla 2026-12-02 120557.png
+230,05_Replica-ZFS/B_instalar-Debian,013_dominio-tempest.lab.png,Dominio tempest.lab,Captura de pantalla 2026-12-02 120613.png
+231,05_Replica-ZFS/B_instalar-Debian,014_clave-de-root.png,Clave de root,Captura de pantalla 2026-12-02 120635.png
+232,05_Replica-ZFS/B_instalar-Debian,015_confirmar-clave-de-root.png,Confirmar clave de root,Captura de pantalla 2026-12-02 120650.png
+233,05_Replica-ZFS/B_instalar-Debian,016_nombre-completo-del-usuario-sysadmin.png,Nombre completo del usuario: sysadmin,Captura de pantalla 2026-12-02 120742.png
+234,05_Replica-ZFS/B_instalar-Debian,017_usuario-sysadmin.png,Usuario: sysadmin,Captura de pantalla 2026-12-02 120755.png
+235,05_Replica-ZFS/B_instalar-Debian,018_clave-de-sysadmin.png,Clave de sysadmin,Captura de pantalla 2026-12-02 120810.png
+236,05_Replica-ZFS/B_instalar-Debian,019_confirmar-clave-de-sysadmin.png,Confirmar clave de sysadmin,Captura de pantalla 2026-12-02 120823.png
+237,05_Replica-ZFS/B_instalar-Debian,020_particionado-guiado-todo-el-disco.png,"Particionado guiado, todo el disco",Captura de pantalla 2026-12-02 121000.png
+238,05_Replica-ZFS/B_instalar-Debian,021_disco-del-sistema-sda-sdb-queda-libre-para-zfs.png,Disco del sistema: sda (sdb queda libre para ZFS),Captura de pantalla 2026-12-02 121013.png
+239,05_Replica-ZFS/B_instalar-Debian,022_todos-los-ficheros-en-una-particion.png,Todos los ficheros en una partición,Captura de pantalla 2026-12-02 121025.png
+240,05_Replica-ZFS/B_instalar-Debian,023_resumen-sda-ext4-swap-sdb-sin-tocar.png,"Resumen: sda ext4 + swap, sdb sin tocar",Captura de pantalla 2026-12-02 121036.png
+241,05_Replica-ZFS/B_instalar-Debian,024_escribir-los-cambios-en-el-disco.png,Escribir los cambios en el disco,Captura de pantalla 2026-12-02 121047.png
+242,05_Replica-ZFS/B_instalar-Debian,025_no-analizar-mas-medios.png,No analizar más medios,Captura de pantalla 2026-12-02 121300.png
+243,05_Replica-ZFS/B_instalar-Debian,026_pais-de-la-replica-estados-unidos.png,País de la réplica: Estados Unidos,Captura de pantalla 2026-12-02 121402.png
+244,05_Replica-ZFS/B_instalar-Debian,027_replica-deb.debian.org.png,Réplica deb.debian.org,Captura de pantalla 2026-12-02 121413.png
+245,05_Replica-ZFS/B_instalar-Debian,028_proxy-http-en-blanco.png,Proxy HTTP en blanco,Captura de pantalla 2026-12-02 121425.png
+246,05_Replica-ZFS/B_instalar-Debian,029_programas-solo-ssh-server-y-utilidades-estandar.png,Programas: solo SSH server y utilidades estándar,Captura de pantalla 2026-12-02 121654.png
+247,05_Replica-ZFS/B_instalar-Debian,030_instalar-grub-en-el-disco-principal.png,Instalar GRUB en el disco principal,Captura de pantalla 2026-12-02 121836.png
+248,05_Replica-ZFS/B_instalar-Debian,031_grub-en-dev-sda.png,GRUB en /dev/sda,Captura de pantalla 2026-12-02 121854.png
+249,05_Replica-ZFS/B_instalar-Debian,032_instalacion-completada.png,Instalación completada,Captura de pantalla 2026-12-02 121956.png
+250,05_Replica-ZFS/C_acceso-y-sudo,033_primer-inicio-login-sysadmin-ip-a-muestra-10.10.20.31-24.png,"Primer inicio: login sysadmin, ip a muestra 10.10.20.31/24",Captura de pantalla 2026-12-02 122039.png
+251,05_Replica-ZFS/C_acceso-y-sudo,034_ssh-replica-desde-el-host-por-el-bastion-johnny-127.0.0.1-y-luego-sysa.png,ssh replica desde el host por el bastión (johnny@127.0.0.1 y luego sysadmin@10.10.20.31),Captura de pantalla 2026-12-02 122121.png
+253,05_Replica-ZFS/C_acceso-y-sudo,035_como-root-instalar-sudo-y-usermod-ag-sudo-sysadmin.png,Como root: instalar sudo y usermod -aG sudo sysadmin,Captura de pantalla 2026-12-02 122700.png
+254,05_Replica-ZFS/C_acceso-y-sudo,036_nueva-sesion-sysadmin-ya-pertenece-al-grupo-sudo.png,Nueva sesión: sysadmin ya pertenece al grupo sudo,Captura de pantalla 2026-12-02 122928.png
+257,05_Replica-ZFS/D_ZFS-instalar,037_sed-corregido-contrib-activado-en-sources.list.png,sed corregido: contrib activado en sources.list,Captura de pantalla 2026-12-02 123210.png
+258,05_Replica-ZFS/D_ZFS-instalar,038_apt-update-con-contrib-zfs-dkms-2.3.9-disponible.png,apt update con contrib; zfs-dkms 2.3.9 disponible,Captura de pantalla 2026-12-02 123244.png
+259,05_Replica-ZFS/D_ZFS-instalar,039_apt-install-linux-headers-amd64-zfs-dkms-zfsutils-linux.png,apt install linux-headers-amd64 zfs-dkms zfsutils-linux,Captura de pantalla 2026-12-02 123315.png
+260,05_Replica-ZFS/D_ZFS-instalar,040_aviso-de-licencias-cddl-gpl-de-zfs-dkms-aceptar.png,Aviso de licencias CDDL/GPL de zfs-dkms: Aceptar,Captura de pantalla 2026-12-02 123530.png
+261,05_Replica-ZFS/D_ZFS-instalar,041_modprobe-zfs-zfs-2.3.9-cargado.png,modprobe zfs: zfs-2.3.9 cargado,Captura de pantalla 2026-12-02 124600.png
+262,05_Replica-ZFS/E_pool-respaldo,042_zpool-create-respaldo-dev-sdb-dataset-respaldo-tempest-readonly-instal.png,"zpool create respaldo /dev/sdb, dataset respaldo/tempest readonly; instalar chrony, ufw, rsyslog",Captura de pantalla 2026-12-02 124640.png
+263,05_Replica-ZFS/F_endurecimiento,043_abrir-etc-chrony-chrony.conf.png,Abrir /etc/chrony/chrony.conf,Captura de pantalla 2026-12-02 124722.png
+264,05_Replica-ZFS/F_endurecimiento,044_chrony-contra-pfsense-10.10.20.1-sincronizado.png,chrony contra pfSense 10.10.20.1 sincronizado (^*),Captura de pantalla 2026-12-02 125030.png
+265,05_Replica-ZFS/F_endurecimiento,045_chrony.conf-con-el-pool-de-debian-comentado.png,chrony.conf con el pool de Debian comentado,Captura de pantalla 2026-12-02 125048.png
+266,05_Replica-ZFS/F_endurecimiento,046_sshd-permitrootlogin-no-root-solo-con-llave-desde-10.10.20.30-password.png,sshd: PermitRootLogin no; root solo con llave desde 10.10.20.30; PasswordAuthentication yes,Captura de pantalla 2026-12-02 125139.png
+267,05_Replica-ZFS/F_endurecimiento,047_ufw-ssh-solo-desde-truenas-10.10.20.30-y-la-red-de-gestion-10.10.40.0.png,ufw: SSH solo desde TrueNAS 10.10.20.30 y la red de gestión 10.10.40.0/24,Captura de pantalla 2026-12-02 125221.png
+268,04_TrueNAS/F_replicacion-ZFS,057_credentials-backup-credentials.png,Credentials > Backup Credentials,Captura de pantalla 2026-12-02 130335.png
+269,04_TrueNAS/F_replicacion-ZFS,058_ssh-keypair-replica-key-generado-llave-privada-visible.png,SSH Keypair replica-key generado (llave privada visible),Captura de pantalla 2026-12-02 130532.png
+270,05_Replica-ZFS/G_llave-TrueNAS,048_crear-root-.ssh-con-permisos-700.png,Crear /root/.ssh con permisos 700,Captura de pantalla 2026-12-02 130726.png
+272,05_Replica-ZFS/G_llave-TrueNAS,049_llave-publica-de-truenas-en-root-.ssh-authorized-keys-con-from-10.10.2.png,"Llave pública de TrueNAS en /root/.ssh/authorized_keys con from=""10.10.20.30"" y chmod 600",Captura de pantalla 2026-12-02 131244.png
+273,04_TrueNAS/F_replicacion-ZFS,059_backup-credentials-replica-key-creada-ssh-connections-add.png,Backup Credentials: replica-key creada; SSH Connections > Add,Captura de pantalla 2026-12-02 131456.png
+274,04_TrueNAS/F_replicacion-ZFS,060_nueva-conexion-ssh-replica-conexion-a-root-10.10.20.31-22-con-replica.png,Nueva conexión SSH replica-conexion a root@10.10.20.31:22 con replica-key,Captura de pantalla 2026-12-02 131659.png
+275,04_TrueNAS/F_replicacion-ZFS,061_data-protection-replication-tasks-add.png,Data Protection > Replication Tasks > Add,Captura de pantalla 2026-12-02 131754.png
+276,04_TrueNAS/F_replicacion-ZFS,062_asistente-tanque-compartido-a-respaldo-tempest-compartido-por-replica.png,Asistente: tanque/compartido a respaldo/tempest/compartido por replica-conexion,Captura de pantalla 2026-12-02 132011.png
+277,04_TrueNAS/F_replicacion-ZFS,063_asistente-when-programacion-diaria-por-defecto-retencion-never-delete.png,"Asistente (When): programación diaria por defecto, retención Never Delete",Captura de pantalla 2026-12-02 132211.png
+278,04_TrueNAS/F_replicacion-ZFS,064_programacion-personalizada-minuto-5-de-cada-hora.png,Programación personalizada: minuto 5 de cada hora,Captura de pantalla 2026-12-02 132412.png
+279,04_TrueNAS/F_replicacion-ZFS,065_programacion-final-a-los-5-minutos-de-cada-hora.png,Programación final: a los 5 minutos de cada hora,Captura de pantalla 2026-12-02 132507.png
+280,04_TrueNAS/G_zona-horaria,068_system-general-settings.png,System > General Settings,Captura de pantalla 2026-12-02 132531.png
+281,04_TrueNAS/G_zona-horaria,069_localization-zona-horaria-america-los-angeles.png,Localization: zona horaria America/Los_Angeles,Captura de pantalla 2026-12-02 132554.png
+282,04_TrueNAS/G_zona-horaria,070_localization-cambiar-a-america-bogota.png,Localization: cambiar a America/Bogota,Captura de pantalla 2026-12-02 132634.png
+283,04_TrueNAS/F_replicacion-ZFS,066_tarea-de-replicacion-creada-pending.png,Tarea de replicación creada (PENDING),Captura de pantalla 2026-12-02 132737.png
+284,04_TrueNAS/F_replicacion-ZFS,067_replicacion-tanque-compartido-success.png,Replicación tanque/compartido: SUCCESS,Captura de pantalla 2026-12-02 132814.png
+285,05_Replica-ZFS/H_verificacion,050_snapshot-recibido-en-respaldo-tempest-compartido-cifrado-aes-256-gcm-c.png,Snapshot recibido en respaldo/tempest/compartido; cifrado aes-256-gcm con llave no disponible (reposo cifrado),Captura de pantalla 2026-12-02 132850.png
+286,05_Replica-ZFS/I_retencion,051_abrir-usr-local-sbin-retener.sh.png,Abrir /usr/local/sbin/retener.sh,Captura de pantalla 2026-12-02 132918.png
+287,05_Replica-ZFS/I_retencion,052_retener.sh-hold-de-14-dias-sobre-los-snapshots-de-las-00-00.png,retener.sh: hold de 14 días sobre los snapshots de las 00:00,Captura de pantalla 2026-12-02 132934.png
+288,05_Replica-ZFS/I_retencion,053_chmod-750-y-cron-etc-cron.d-retencion-al-minuto-15-de-cada-hora.png,chmod 750 y cron /etc/cron.d/retencion al minuto 15 de cada hora,Captura de pantalla 2026-12-02 133001.png
+289,05_Replica-ZFS/I_retencion,054_prueba-de-hold-destroy-el-snapshot-de-las-00-00-del-04-12-aun-no-exist.png,Prueba de hold/destroy: el snapshot de las 00:00 del 04-12 aún no existía (prueba pendiente),Captura de pantalla 2026-12-02 133030.png
+290,06_DMZ-1/A_crear-VM,001_vm-dmz1-web-1-correo-mx1-ubuntu-64-bit-1048-mb.png,"VM Dmz1 (WEB 1 + Correo MX1): Ubuntu 64-bit, 1048 MB",Captura de pantalla 2026-12-02 143430.png
+291,06_DMZ-1/A_crear-VM,002_red-red-interna-trunk-vlan-etiquetada-dentro-de-la-vm.png,Red: red interna trunk (VLAN etiquetada dentro de la VM),Captura de pantalla 2026-12-02 143550.png
+292,06_DMZ-1/B_instalar-Ubuntu,003_instalador-enp0s3-add-a-vlan-tag.png,Instalador: enp0s3 > Add a VLAN tag,Captura de pantalla 2026-12-02 143934.png
+293,06_DMZ-1/B_instalar-Ubuntu,004_vlan-30-sobre-enp0s3.png,VLAN 30 sobre enp0s3,Captura de pantalla 2026-12-02 144001.png
+294,06_DMZ-1/B_instalar-Ubuntu,005_enp0s3-sin-ip-desactivado.png,enp0s3 sin IP (Desactivado),Captura de pantalla 2026-12-02 144100.png
+295,06_DMZ-1/B_instalar-Ubuntu,006_enp0s3.30-manual-10.10.30.11-24-gw-y-dns-10.10.30.1-dominio-tempest.la.png,"enp0s3.30 manual: 10.10.30.11/24, gw y DNS 10.10.30.1, dominio tempest.lab",Captura de pantalla 2026-12-02 144317.png
+296,06_DMZ-1/B_instalar-Ubuntu,007_resumen-de-red-enp0s3.30-estatica-10.10.30.11-24.png,Resumen de red: enp0s3.30 estática 10.10.30.11/24,Captura de pantalla 2026-12-02 144331.png
+297,06_DMZ-1/B_instalar-Ubuntu,008_disco-completo-con-lvm.png,Disco completo con LVM,Captura de pantalla 2026-12-02 144409.png
+298,06_DMZ-1/B_instalar-Ubuntu,009_perfil-servidor-dmz1-usuario-sysadmin.png,"Perfil: servidor dmz1, usuario sysadmin",Captura de pantalla 2026-12-02 144444.png
+299,06_DMZ-1/B_instalar-Ubuntu,010_instalar-openssh-server.png,Instalar OpenSSH server,Captura de pantalla 2026-12-02 144455.png
+300,06_DMZ-1/C_red-y-endurecimiento,011_ssh-dmz1-desde-el-host-por-el-bastion-ubuntu-20.04.6.png,ssh dmz1 desde el host por el bastión: Ubuntu 20.04.6,Captura de pantalla 2026-12-02 153320.png
+301,06_DMZ-1/C_red-y-endurecimiento,012_apt-update-y-full-upgrade.png,apt update y full-upgrade,Captura de pantalla 2026-12-02 153427.png
+302,06_DMZ-1/C_red-y-endurecimiento,013_instalar-chrony-fail2ban-ufw-curl-vim-y-needrestart.png,"Instalar chrony, fail2ban, ufw, curl, vim y needrestart",Captura de pantalla 2026-12-02 154801.png
+303,06_DMZ-1/C_red-y-endurecimiento,014_quitar-snapd.png,Quitar snapd,Captura de pantalla 2026-12-02 155103.png
+304,06_DMZ-1/C_red-y-endurecimiento,015_zona-horaria-america-bogota-y-cloud-init-desactivado.png,Zona horaria America/Bogota y cloud-init desactivado,Captura de pantalla 2026-12-02 155130.png
+305,06_DMZ-1/C_red-y-endurecimiento,016_lvextend-lv-raiz-de-14-a-28-gib.png,lvextend: LV raíz de 14 a 28 GiB,Captura de pantalla 2026-12-02 155147.png
+306,06_DMZ-1/C_red-y-endurecimiento,017_chrony-contra-la-puerta-de-enlace-10.10.30.1.png,chrony contra la puerta de enlace 10.10.30.1,Captura de pantalla 2026-12-02 155221.png
+307,06_DMZ-1/C_red-y-endurecimiento,018_sshd-10-tempest.conf-sin-root-maxauthtries-3-allowusers-sysadmin-passw.png,"sshd 10-tempest.conf: sin root, MaxAuthTries 3, AllowUsers sysadmin; PasswordAuthentication yes",Captura de pantalla 2026-12-02 155248.png
+308,06_DMZ-1/C_red-y-endurecimiento,019_ufw-entrada-denegada-salvo-ssh-desde-gestion-10.10.40.0-24.png,ufw: entrada denegada salvo SSH desde gestión 10.10.40.0/24,Captura de pantalla 2026-12-02 155334.png
+309,06_DMZ-1/C_red-y-endurecimiento,020_sysctl-90-tempest.conf-rp-filter-sin-redirects-log-martians-syncookies.png,"sysctl 90-tempest.conf: rp_filter, sin redirects, log_martians, syncookies",Captura de pantalla 2026-12-02 155358.png
+310,06_DMZ-1/C_red-y-endurecimiento,021_sysctl-system-aplicado-aviso-inofensivo-de-promote-secondaries.png,sysctl --system aplicado (aviso inofensivo de promote_secondaries),Captura de pantalla 2026-12-02 155407.png
+311,06_DMZ-1/C_red-y-endurecimiento,022_sudo-reboot.png,sudo reboot,Captura de pantalla 2026-12-02 155507.png
+312,06_DMZ-1/D_verificacion,023_tras-reiniciar-chrony-sincronizado-con-gateway-y-ufw-activo-22-tcp-des.png,Tras reiniciar: chrony sincronizado con _gateway y ufw activo (22/tcp desde 10.10.40.0/24),Captura de pantalla 2026-12-02 155607.png
+313,06_DMZ-1/D_verificacion,024_sshd-t-maxauthtries-3-permitrootlogin-no-allowusers-sysadmin.png,"sshd -T: maxauthtries 3, permitrootlogin no, allowusers sysadmin",Captura de pantalla 2026-12-02 155616.png
+314,06_DMZ-1/D_verificacion,025_hostnamectl-ip-ruta-y-disco-dmz1-10.10.30.11-24-en-enp0s3.30-28-gb.png,"hostnamectl, ip, ruta y disco: dmz1 10.10.30.11/24 en enp0s3.30, 28 GB",Captura de pantalla 2026-12-02 155638.png
+315,07_DMZ-2/A_instalar-Ubuntu,001_enp0s3-sin-ip-desactivado.png,enp0s3 sin IP (Desactivado),Captura de pantalla 2026-12-02 155724.png
+316,07_DMZ-2/A_instalar-Ubuntu,002_enp0s3-add-a-vlan-tag.png,enp0s3 > Add a VLAN tag,Captura de pantalla 2026-12-02 155742.png
+317,07_DMZ-2/A_instalar-Ubuntu,003_vlan-30-sobre-enp0s3.png,VLAN 30 sobre enp0s3,Captura de pantalla 2026-12-02 155756.png
+318,07_DMZ-2/A_instalar-Ubuntu,004_enp0s3.30-edit-ipv4.png,enp0s3.30 > Edit IPv4,Captura de pantalla 2026-12-02 155808.png
+319,07_DMZ-2/A_instalar-Ubuntu,005_enp0s3.30-manual-10.10.30.12-24-gw-y-dns-10.10.30.1-dominio-tempest.la.png,"enp0s3.30 manual: 10.10.30.12/24, gw y DNS 10.10.30.1, dominio tempest.lab",Captura de pantalla 2026-12-02 160121.png
+320,07_DMZ-2/A_instalar-Ubuntu,006_disco-completo-con-lvm.png,Disco completo con LVM,Captura de pantalla 2026-12-02 160153.png
+321,07_DMZ-2/A_instalar-Ubuntu,007_perfil-servidor-dmz2-usuario-sysadmin.png,"Perfil: servidor dmz2, usuario sysadmin",Captura de pantalla 2026-12-02 160226.png
+322,07_DMZ-2/A_instalar-Ubuntu,008_instalar-openssh-server.png,Instalar OpenSSH server,Captura de pantalla 2026-12-02 160236.png
+323,07_DMZ-2/B_red-y-endurecimiento,009_ssh-dmz2-desde-el-host-por-el-bastion-ubuntu-20.04.6.png,ssh dmz2 desde el host por el bastión: Ubuntu 20.04.6,Captura de pantalla 2026-12-02 162604.png
+324,07_DMZ-2/B_red-y-endurecimiento,010_apt-update-y-full-upgrade.png,apt update y full-upgrade,Captura de pantalla 2026-12-02 162736.png
+325,07_DMZ-2/B_red-y-endurecimiento,011_quitar-snapd.png,Quitar snapd,Captura de pantalla 2026-12-02 163739.png
+326,07_DMZ-2/B_red-y-endurecimiento,012_zona-horaria-america-bogota-y-cloud-init-desactivado.png,Zona horaria America/Bogota y cloud-init desactivado,Captura de pantalla 2026-12-02 163804.png
+327,07_DMZ-2/B_red-y-endurecimiento,013_lvextend-lv-raiz-de-14-a-28-gib.png,lvextend: LV raíz de 14 a 28 GiB,Captura de pantalla 2026-12-02 163822.png
+328,07_DMZ-2/B_red-y-endurecimiento,014_instalar-chrony-fail2ban-ufw-curl-vim-y-needrestart.png,"Instalar chrony, fail2ban, ufw, curl, vim y needrestart",Captura de pantalla 2026-12-02 163914.png
+329,07_DMZ-2/B_red-y-endurecimiento,015_chrony-contra-la-puerta-de-enlace-10.10.30.1.png,chrony contra la puerta de enlace 10.10.30.1,Captura de pantalla 2026-12-02 164018.png
+330,07_DMZ-2/B_red-y-endurecimiento,016_sshd-10-tempest.conf-sin-root-maxauthtries-3-allowusers-sysadmin-passw.png,"sshd 10-tempest.conf: sin root, MaxAuthTries 3, AllowUsers sysadmin; PasswordAuthentication yes",Captura de pantalla 2026-12-02 164040.png
+331,07_DMZ-2/B_red-y-endurecimiento,017_ufw-entrada-denegada-salvo-ssh-desde-gestion-10.10.40.0-24.png,ufw: entrada denegada salvo SSH desde gestión 10.10.40.0/24,Captura de pantalla 2026-12-02 164114.png
+332,07_DMZ-2/B_red-y-endurecimiento,018_sysctl-90-tempest.conf.png,sysctl 90-tempest.conf,Captura de pantalla 2026-12-02 164129.png
+333,07_DMZ-2/B_red-y-endurecimiento,019_sysctl-system-aplicado-aviso-inofensivo-de-promote-secondaries.png,sysctl --system aplicado (aviso inofensivo de promote_secondaries),Captura de pantalla 2026-12-02 164143.png
+334,07_DMZ-2/B_red-y-endurecimiento,020_sudo-reboot.png,sudo reboot,Captura de pantalla 2026-12-02 164239.png
+335,07_DMZ-2/C_verificacion,021_tras-reiniciar-chrony-sincronizado-y-ufw-activo.png,Tras reiniciar: chrony sincronizado y ufw activo,Captura de pantalla 2026-12-02 164314.png
+336,07_DMZ-2/C_verificacion,022_sshd-t-maxauthtries-3-permitrootlogin-no-allowusers-sysadmin.png,"sshd -T: maxauthtries 3, permitrootlogin no, allowusers sysadmin",Captura de pantalla 2026-12-02 164326.png
+337,07_DMZ-2/C_verificacion,023_hostnamectl-ip-ruta-y-disco-dmz2-10.10.30.12-24-en-enp0s3.30-28-gb.png,"hostnamectl, ip, ruta y disco: dmz2 10.10.30.12/24 en enp0s3.30, 28 GB",Captura de pantalla 2026-12-02 164342.png
+338,08_DMZ-servicios/A_certificados,001_scp-desde-el-host-tempest-ca-portal-y-mail-crt-key-a-tmp-de-dmz1-y-dmz.png,"scp desde el host: Tempest-CA, portal y mail (crt + key) a /tmp de dmz1 y dmz2",Captura de pantalla 2026-12-02 164529.png
+339,08_DMZ-servicios/A_certificados,002_dmz1-ca-en-el-almacen-del-sistema-portal.tempest.lab-san-10.10.30.100.png,"dmz1: CA en el almacén del sistema; portal.tempest.lab (SAN 10.10.30.100) y mail1/mail2, vencen 2028-01-04",Captura de pantalla 2026-12-02 164903.png
+340,08_DMZ-servicios/A_certificados,003_dmz2-lo-mismo-que-dmz1.png,dmz2: lo mismo que dmz1,Captura de pantalla 2026-12-02 164911.png
+341,08_DMZ-servicios/B_paquetes-y-firewall,004_dmz1-instalar-apache2-php-haproxy-keepalived-y-mysql-client.png,"dmz1: instalar apache2, PHP, haproxy, keepalived y mysql-client",Captura de pantalla 2026-12-02 165115.png
+342,08_DMZ-servicios/B_paquetes-y-firewall,005_dmz2-instalar-los-mismos-paquetes.png,dmz2: instalar los mismos paquetes,Captura de pantalla 2026-12-02 165130.png
+343,08_DMZ-servicios/B_paquetes-y-firewall,006_dmz1-ufw-443-abierto-80-desde-10.10.0.0-16-8080-desde-la-dmz.png,"dmz1 ufw: 443 abierto, 80 desde 10.10.0.0/16, 8080 desde la DMZ",Captura de pantalla 2026-12-02 170240.png
+344,08_DMZ-servicios/B_paquetes-y-firewall,007_dmz2-ufw-mismas-reglas.png,dmz2 ufw: mismas reglas,Captura de pantalla 2026-12-02 170247.png
+345,08_DMZ-servicios/B_paquetes-y-firewall,008_dmz1-permitir-vrrp-protocolo-112-de-la-dmz-en-before.rules.png,dmz1: permitir VRRP (protocolo 112) de la DMZ en before.rules,Captura de pantalla 2026-12-02 170426.png
+346,08_DMZ-servicios/B_paquetes-y-firewall,009_dmz2-permitir-vrrp-en-before.rules.png,dmz2: permitir VRRP en before.rules,Captura de pantalla 2026-12-02 170432.png
+347,08_DMZ-servicios/B_paquetes-y-firewall,010_dmz2-before.rules-con-la-regla-vrrp-antes-de-commit.png,dmz2: before.rules con la regla VRRP antes de COMMIT,Captura de pantalla 2026-12-02 170617.png
+348,08_DMZ-servicios/B_paquetes-y-firewall,011_dmz1-ufw-reload-grep-112-vacio-porque-iptables-lo-muestra-como-vrrp-ve.png,dmz1: ufw reload (grep 112 vacío porque iptables lo muestra como vrrp; ver 354),Captura de pantalla 2026-12-02 170735.png
+349,08_DMZ-servicios/B_paquetes-y-firewall,012_dmz2-ufw-reload-grep-112-vacio-ver-355.png,dmz2: ufw reload (grep 112 vacío; ver 355),Captura de pantalla 2026-12-02 170739.png
+350,08_DMZ-servicios/B_paquetes-y-firewall,013_dmz1-ip-nonlocal-bind-1-para-la-vip.png,dmz1: ip_nonlocal_bind=1 para la VIP,Captura de pantalla 2026-12-02 170813.png
+351,08_DMZ-servicios/B_paquetes-y-firewall,014_dmz2-ip-nonlocal-bind-1-para-la-vip.png,dmz2: ip_nonlocal_bind=1 para la VIP,Captura de pantalla 2026-12-02 170818.png
+352,08_DMZ-servicios/B_paquetes-y-firewall,015_dmz1-sysctl-system.png,dmz1: sysctl --system,Captura de pantalla 2026-12-02 170844.png
+353,08_DMZ-servicios/B_paquetes-y-firewall,016_dmz2-sysctl-system.png,dmz2: sysctl --system,Captura de pantalla 2026-12-02 170856.png
+354,08_DMZ-servicios/B_paquetes-y-firewall,017_dmz1-reglas-ufw-numeradas-y-vrrp-aceptado.png,dmz1: reglas ufw numeradas y VRRP aceptado,Captura de pantalla 2026-12-02 171039.png
+355,08_DMZ-servicios/B_paquetes-y-firewall,018_dmz2-reglas-ufw-numeradas-y-vrrp-aceptado.png,dmz2: reglas ufw numeradas y VRRP aceptado,Captura de pantalla 2026-12-02 171044.png
+356,08_DMZ-servicios/C_apache,019_dmz1-apache-escucha-en-8080-y-se-desactiva-000-default.png,dmz1: Apache escucha en 8080 y se desactiva 000-default,Captura de pantalla 2026-12-02 234416.png
+357,08_DMZ-servicios/C_apache,020_dmz2-apache-escucha-en-8080-y-se-desactiva-000-default.png,dmz2: Apache escucha en 8080 y se desactiva 000-default,Captura de pantalla 2026-12-02 234422.png
+358,08_DMZ-servicios/C_apache,021_dmz1-servertokens-prod-serversignature-off-y-carpeta-var-www-portal.png,"dmz1: ServerTokens Prod, ServerSignature Off y carpeta /var/www/portal",Captura de pantalla 2026-12-02 234459.png
+359,08_DMZ-servicios/C_apache,022_dmz2-servertokens-prod-serversignature-off-y-carpeta-var-www-portal.png,"dmz2: ServerTokens Prod, ServerSignature Off y carpeta /var/www/portal",Captura de pantalla 2026-12-02 234505.png
+360,08_DMZ-servicios/C_apache,023_dmz1-virtualhost-portal.tempest.lab-en-8080-activado.png,dmz1: VirtualHost portal.tempest.lab en *:8080 activado,Captura de pantalla 2026-12-02 234545.png
+361,08_DMZ-servicios/C_apache,024_dmz2-virtualhost-portal.tempest.lab-en-8080-activado.png,dmz2: VirtualHost portal.tempest.lab en *:8080 activado,Captura de pantalla 2026-12-02 234550.png
+363,08_DMZ-servicios/D_portal-PHP,025_dmz1-crear-etc-portal-root-www-data-750-y-editar-db.php.png,dmz1: crear /etc/portal (root:www-data 750) y editar db.php,Captura de pantalla 2026-12-02 235100.png
+364,08_DMZ-servicios/D_portal-PHP,026_dmz2-crear-etc-portal-y-editar-db.php.png,dmz2: crear /etc/portal y editar db.php,Captura de pantalla 2026-12-02 235104.png
+365,08_DMZ-servicios/D_portal-PHP,027_dmz1-db.php-host-db.tempest.lab-usuario-app-clave-tempest-123-base-fac.png,"dmz1 db.php: host db.tempest.lab, usuario app, clave Tempest*123, base facturacion",Captura de pantalla 2026-12-02 235138.png
+366,08_DMZ-servicios/D_portal-PHP,028_dmz2-db.php-mismos-datos-de-conexion.png,dmz2 db.php: mismos datos de conexión,Captura de pantalla 2026-12-02 235207.png
+367,08_DMZ-servicios/D_portal-PHP,029_dmz1-db.php-640-root-www-data-www-data-lo-lee-y-sysadmin-no.png,dmz1: db.php 640 root:www-data; www-data lo lee y sysadmin no,Captura de pantalla 2026-12-02 235353.png
+368,08_DMZ-servicios/D_portal-PHP,030_dmz2-db.php-640-root-www-data-www-data-lo-lee-y-sysadmin-no.png,dmz2: db.php 640 root:www-data; www-data lo lee y sysadmin no,Captura de pantalla 2026-12-02 235430.png
+369,08_DMZ-servicios/D_portal-PHP,031_dmz1-editar-var-www-portal-index.php.png,dmz1: editar /var/www/portal/index.php,Captura de pantalla 2026-12-02 235454.png
+370,08_DMZ-servicios/D_portal-PHP,032_dmz1-index.php-conexion-tls-a-mysql-con-tempest-ca.pem-y-tabla-de-fact.png,dmz1 index.php: conexión TLS a MySQL con tempest-ca.pem y tabla de facturas,Captura de pantalla 2026-12-02 235509.png
+371,08_DMZ-servicios/D_portal-PHP,033_dmz2-editar-var-www-portal-index.php.png,dmz2: editar /var/www/portal/index.php,Captura de pantalla 2026-12-02 235530.png
+372,08_DMZ-servicios/D_portal-PHP,034_dmz2-index.php-mismo-contenido.png,dmz2 index.php: mismo contenido,Captura de pantalla 2026-12-02 235543.png
+373,03_pfSense/D_alias,019_dashboard-pfsense-2.7.2-usuario-tempest-desde-10.10.40.50-firewall-ali.png,Dashboard pfSense 2.7.2 (usuario Tempest desde 10.10.40.50) > Firewall > Aliases,Captura de pantalla 2026-12-03 001447.png
+374,03_pfSense/D_alias,020_alias-dmz-web-10.10.30.11-y-10.10.30.12.png,Alias DMZ_WEB: 10.10.30.11 y 10.10.30.12,Captura de pantalla 2026-12-03 001909.png
+375,03_pfSense/D_alias,021_alias-portal-vip-10.10.30.100.png,Alias PORTAL_VIP: 10.10.30.100,Captura de pantalla 2026-12-03 001922.png
+376,03_pfSense/D_alias,022_alias-srv-db-10.10.20.10-y-10.10.20.11.png,Alias SRV_DB: 10.10.20.10 y 10.10.20.11,Captura de pantalla 2026-12-03 001937.png
+377,03_pfSense/D_alias,023_alias-truenas-10.10.20.30.png,Alias TRUENAS: 10.10.20.30,Captura de pantalla 2026-12-03 001951.png
+378,03_pfSense/D_alias,024_alias-mail1-10.10.30.11.png,Alias MAIL1: 10.10.30.11,Captura de pantalla 2026-12-03 002004.png
+379,03_pfSense/D_alias,025_alias-gestion-srv-10.10.40.10.png,Alias GESTION_SRV: 10.10.40.10,Captura de pantalla 2026-12-03 002016.png
+380,03_pfSense/D_alias,026_alias-de-puertos-correo-cliente-465-587-993.png,"Alias de puertos CORREO_CLIENTE: 465, 587, 993",Captura de pantalla 2026-12-03 002037.png
+381,03_pfSense/D_alias,027_lista-de-alias-ip-incluye-red-privada-y-apply-changes.png,Lista de alias IP (incluye RED_PRIVADA) y Apply Changes,Captura de pantalla 2026-12-03 002048.png
+382,03_pfSense/D_alias,028_alias-de-puertos-correo-cliente-y-puertos-web-80-443.png,"Alias de puertos: CORREO_CLIENTE y PUERTOS_WEB (80, 443)",Captura de pantalla 2026-12-03 002108.png
+383,03_pfSense/E_reglas,029_firewall-rules.png,Firewall > Rules,Captura de pantalla 2026-12-03 002136.png
+384,03_pfSense/E_reglas,030_reglas-dmz-dns-ntp-ping-salida-web-portal-a-bd-3306-por-tls-con-trafic.png,"Reglas DMZ: DNS, NTP, ping, salida web, portal a BD 3306 por TLS (con tráfico) y bloqueo por defecto",Captura de pantalla 2026-12-03 003118.png
+385,03_pfSense/E_reglas,031_regla-dmz-dmz-web-a-srv-db-puerto-3306-portal-a-bd-por-tls.png,Regla DMZ: DMZ_WEB a SRV_DB puerto 3306 (Portal a BD por TLS),Captura de pantalla 2026-12-03 003159.png
+386,03_pfSense/E_reglas,032_reglas-usuarios-correo-a-mail1-portal-a-portal-vip-y-smb-445-a-truenas.png,"Reglas USUARIOS: correo a MAIL1, portal a PORTAL_VIP y SMB 445 a TRUENAS",Captura de pantalla 2026-12-03 003246.png
+387,03_pfSense/E_reglas,033_regla-usuarios-a-mail1-puertos-correo-cliente.png,Regla USUARIOS a MAIL1 puertos CORREO_CLIENTE,Captura de pantalla 2026-12-03 003322.png
+388,03_pfSense/E_reglas,034_regla-usuarios-a-portal-vip-puertos-puertos-web.png,Regla USUARIOS a PORTAL_VIP puertos PUERTOS_WEB,Captura de pantalla 2026-12-03 003337.png
+389,03_pfSense/E_reglas,035_regla-usuarios-a-truenas-puerto-445-smb.png,Regla USUARIOS a TRUENAS puerto 445 (SMB),Captura de pantalla 2026-12-03 003347.png
+390,03_pfSense/E_reglas,036_reglas-usuarios-completas-y-apply-changes.png,Reglas USUARIOS completas y Apply Changes,Captura de pantalla 2026-12-03 003354.png
+391,08_DMZ-servicios/D_portal-PHP,035_dmz1-salud.html-y-ca-publicada-curl-local-muestra-atendido-por-dmz1-y.png,"dmz1: salud.html y CA publicada; curl local muestra ""Atendido por dmz1"" y la tabla de facturas (conecta a la BD)",Captura de pantalla 2026-12-03 003542.png
+392,08_DMZ-servicios/D_portal-PHP,036_dmz2-lo-mismo-atendido-por-dmz2.png,"dmz2: lo mismo, ""Atendido por dmz2""",Captura de pantalla 2026-12-03 003547.png
+393,08_DMZ-servicios/E_sincronizacion,037_dmz2-usuario-websync-dueno-de-var-www-portal-allowusers-sysadmin-websy.png,"dmz2: usuario websync dueño de /var/www/portal, AllowUsers sysadmin websync, SSH desde dmz1",Captura de pantalla 2026-12-03 003709.png
+394,08_DMZ-servicios/E_sincronizacion,038_dmz1-llave-ed25519-root-.ssh-sync-dmz2.png,dmz1: llave ed25519 /root/.ssh/sync_dmz2,Captura de pantalla 2026-12-03 003813.png
+395,08_DMZ-servicios/E_sincronizacion,039_dmz1-llave-publica-sync-dmz2.pub.png,dmz1: llave pública sync_dmz2.pub,Captura de pantalla 2026-12-03 003838.png
+396,08_DMZ-servicios/E_sincronizacion,040_dmz2-authorized-keys-de-websync-con-from-10.10.30.11.png,"dmz2: authorized_keys de websync con from=""10.10.30.11""",Captura de pantalla 2026-12-03 004630.png
+397,08_DMZ-servicios/E_sincronizacion,041_dmz2-permisos-700-600-y-huella-de-la-llave-correcta.png,dmz2: permisos 700/600 y huella de la llave correcta,Captura de pantalla 2026-12-03 004658.png
+398,08_DMZ-servicios/E_sincronizacion,042_dmz1-ssh-con-la-llave-a-websync-10.10.30.12-responde-dmz2.png,dmz1: ssh con la llave a websync@10.10.30.12 responde dmz2,Captura de pantalla 2026-12-03 004729.png
+399,08_DMZ-servicios/E_sincronizacion,043_dmz1-rsync-del-portal-a-dmz2-y-cron-etc-cron.d-sync-portal-cada-minuto.png,dmz1: rsync del portal a dmz2 y cron /etc/cron.d/sync-portal cada minuto,Captura de pantalla 2026-12-03 004801.png
+400,08_DMZ-servicios/E_sincronizacion,044_dmz2-archivos-del-portal-recibidos.png,dmz2: archivos del portal recibidos,Captura de pantalla 2026-12-03 004819.png
+401,08_DMZ-servicios/F_haproxy-keepalived,045_dmz1-portal.pem-crt-key-ca-en-etc-haproxy-certs-640-root-haproxy.png,"dmz1: portal.pem (crt + key + CA) en /etc/haproxy/certs, 640 root:haproxy",Captura de pantalla 2026-12-03 005040.png
+402,08_DMZ-servicios/F_haproxy-keepalived,046_dmz2-portal.pem-igual.png,dmz2: portal.pem igual,Captura de pantalla 2026-12-03 005046.png
+403,08_DMZ-servicios/F_haproxy-keepalived,047_dmz1-haproxy.cfg-https-en-10.10.30.100-443-tls-1.2-hsts-80-redirige-ba.png,"dmz1 haproxy.cfg: HTTPS en 10.10.30.100:443 (TLS 1.2+, HSTS), 80 redirige, backend dmz1/dmz2:8080 con chequeo /salud.html",Captura de pantalla 2026-12-03 005149.png
+404,08_DMZ-servicios/F_haproxy-keepalived,048_dmz2-haproxy.cfg-mismo-contenido.png,dmz2 haproxy.cfg: mismo contenido,Captura de pantalla 2026-12-03 005219.png
+405,08_DMZ-servicios/F_haproxy-keepalived,049_dmz1-haproxy-c-falla-en-la-linea-51-srv-name-no-existe-en-haproxy-2.0.png,dmz1: haproxy -c falla en la línea 51 (%[srv_name] no existe en HAProxy 2.0) y avisa de DH 1024,Captura de pantalla 2026-12-03 005246.png
+406,08_DMZ-servicios/F_haproxy-keepalived,050_dmz2-el-mismo-error-de-haproxy.cfg.png,dmz2: el mismo error de haproxy.cfg,Captura de pantalla 2026-12-03 005252.png
+407,08_DMZ-servicios/F_haproxy-keepalived,051_dmz1-editar-etc-keepalived-keepalived.conf.png,dmz1: editar /etc/keepalived/keepalived.conf,Captura de pantalla 2026-12-03 005418.png
+408,08_DMZ-servicios/F_haproxy-keepalived,052_dmz1-keepalived-master-prioridad-150-vrid-51-en-vlan30-chequeo-pgrep-h.png,"dmz1 keepalived: MASTER, prioridad 150, VRID 51 en vlan30, chequeo pgrep haproxy, unicast",Captura de pantalla 2026-12-03 005427.png
+409,08_DMZ-servicios/F_haproxy-keepalived,053_dmz2-editar-keepalived.conf.png,dmz2: editar keepalived.conf,Captura de pantalla 2026-12-03 005453.png
+410,08_DMZ-servicios/F_haproxy-keepalived,054_dmz2-keepalived-backup-prioridad-100-unicast-desde-10.10.30.12.png,"dmz2 keepalived: BACKUP, prioridad 100, unicast desde 10.10.30.12",Captura de pantalla 2026-12-03 005633.png
+411,08_DMZ-servicios/F_haproxy-keepalived,055_dmz1-netplan-con-la-vlan-renombrada-a-vlan30-10.10.30.11-y-reboot.png,dmz1: netplan con la VLAN renombrada a vlan30 (10.10.30.11) y reboot,Captura de pantalla 2026-12-03 005937.png
+412,08_DMZ-servicios/F_haproxy-keepalived,056_dmz2-netplan-con-vlan30-10.10.30.12-y-reboot.png,dmz2: netplan con vlan30 (10.10.30.12) y reboot,Captura de pantalla 2026-12-03 010106.png
+413,08_DMZ-servicios/G_prueba-failover,057_dmz1-tiene-la-vip-10.10.30.100-y-es-master.png,dmz1 tiene la VIP 10.10.30.100 y es MASTER,Captura de pantalla 2026-12-03 011430.png
+414,08_DMZ-servicios/G_prueba-failover,058_dmz2-queda-en-backup.png,dmz2 queda en BACKUP,Captura de pantalla 2026-12-03 011445.png
+415,08_DMZ-servicios/G_prueba-failover,059_prueba-detener-haproxy-en-dmz1.png,Prueba: detener haproxy en dmz1,Captura de pantalla 2026-12-03 011657.png
+416,08_DMZ-servicios/G_prueba-failover,060_la-vip-pasa-a-dmz2.png,La VIP pasa a dmz2,Captura de pantalla 2026-12-03 011703.png
+417,08_DMZ-servicios/G_prueba-failover,061_arrancar-haproxy-en-dmz1-la-vip-vuelve-a-dmz1.png,Arrancar haproxy en dmz1: la VIP vuelve a dmz1,Captura de pantalla 2026-12-03 011730.png
+418,08_DMZ-servicios/G_prueba-failover,062_dmz2-suelta-la-vip.png,dmz2 suelta la VIP,Captura de pantalla 2026-12-03 011740.png
+419,08_DMZ-servicios/H_correo,063_dmz1-mail.crt-y-mail.key-en-etc-ssl-llave-640-root-ssl-cert.png,dmz1: mail.crt y mail.key en /etc/ssl (llave 640 root:ssl-cert),Captura de pantalla 2026-12-03 113140.png
+420,08_DMZ-servicios/H_correo,064_dmz2-mail.crt-y-mail.key-igual.png,dmz2: mail.crt y mail.key igual,Captura de pantalla 2026-12-03 113148.png
+421,08_DMZ-servicios/H_correo,065_dmz1-debconf-internet-site-mail1.tempest.lab-e-instalar-postfix-doveco.png,"dmz1: debconf (Internet Site, mail1.tempest.lab) e instalar postfix, dovecot, opendkim, opendmarc y policyd-spf",Captura de pantalla 2026-12-03 113811.png
+422,08_DMZ-servicios/H_correo,066_dmz1-existe-etc-postfix-main.cf.png,dmz1: existe /etc/postfix/main.cf,Captura de pantalla 2026-12-03 113944.png
+423,08_DMZ-servicios/H_correo,067_dmz1-buzones-farid-edgar-johnny-y-soporte-creados-con-adduser.png,"dmz1: buzones farid, edgar, johnny y soporte creados con adduser",Captura de pantalla 2026-12-03 114037.png
+424,08_DMZ-servicios/H_correo,068_dmz1-postconf-e-de-tls-sasl-milters-falla-bash-sslv2-event-not-found-e.png,"dmz1: postconf -e de TLS/SASL/milters FALLA: ""-bash: !SSLv2,: event not found"" (el ! dentro de comillas dobles)",Captura de pantalla 2026-12-03 114103.png
+425,08_DMZ-servicios/H_correo,069_dmz1-editar-etc-postfix-master.cf.png,dmz1: editar /etc/postfix/master.cf,Captura de pantalla 2026-12-03 114125.png
+426,08_DMZ-servicios/H_correo,070_dmz1-master.cf-submission-587-y-smtps-465-con-tls-y-sasl-servicio-poli.png,dmz1 master.cf: submission (587) y smtps (465) con TLS y SASL; servicio policyd-spf,Captura de pantalla 2026-12-03 114159.png
+427,08_DMZ-servicios/H_correo,071_dmz1-dovecot-maildir-ssl-required-con-mail.crt-tls-1.2-sin-texto-plano.png,"dmz1 Dovecot: Maildir, ssl required con mail.crt, TLS 1.2+, sin texto plano, socket auth para Postfix",Captura de pantalla 2026-12-03 114259.png
+428,08_DMZ-servicios/H_correo,072_dmz1-dkim-llave-s2026-de-2048-bits-y-registro-txt-s2026.-domainkey.png,dmz1 DKIM: llave s2026 de 2048 bits y registro TXT s2026._domainkey,Captura de pantalla 2026-12-03 114417.png
+429,08_DMZ-servicios/H_correo,073_dmz1-editar-etc-opendkim.conf.png,dmz1: editar /etc/opendkim.conf,Captura de pantalla 2026-12-03 114446.png
+430,08_DMZ-servicios/H_correo,074_dmz1-opendkim.conf-dominio-tempest.lab-selector-s2026-modo-sv-internal.png,"dmz1 opendkim.conf: dominio tempest.lab, selector s2026, modo sv, InternalHosts",Captura de pantalla 2026-12-03 114519.png
+431,08_DMZ-servicios/H_correo,075_dmz1-editar-etc-default-opendkim.png,dmz1: editar /etc/default/opendkim,Captura de pantalla 2026-12-03 114552.png
+433,08_DMZ-servicios/H_correo,076_dmz1-etc-default-opendkim-socket-inet-8891-localhost-guardado.png,dmz1 /etc/default/opendkim: SOCKET=inet:8891@localhost (guardado),Captura de pantalla 2026-12-03 114722.png
+434,08_DMZ-servicios/H_correo,077_dmz1-opendkim-reiniciado-y-escuchando-en-127.0.0.1-8891.png,dmz1: opendkim reiniciado y escuchando en 127.0.0.1:8891,Captura de pantalla 2026-12-03 114801.png
+435,08_DMZ-servicios/H_correo,078_dmz1-opendmarc.conf-authservid-mail1.tempest.lab-socket-inet-8893-loca.png,"dmz1 opendmarc.conf: AuthservID mail1.tempest.lab, socket inet:8893@localhost",Captura de pantalla 2026-12-03 114934.png
+436,08_DMZ-servicios/H_correo,079_dmz1-editar-etc-default-opendmarc.png,dmz1: editar /etc/default/opendmarc,Captura de pantalla 2026-12-03 115042.png
+437,08_DMZ-servicios/H_correo,080_dmz1-etc-default-opendmarc-socket-inet-8893-localhost-guardado.png,dmz1 /etc/default/opendmarc: SOCKET inet:8893@localhost (guardado),Captura de pantalla 2026-12-03 115141.png
+438,08_DMZ-servicios/H_correo,081_dmz1-reiniciar-y-habilitar-opendkim-opendmarc-postfix-y-dovecot-ufw-25.png,"dmz1: reiniciar y habilitar opendkim, opendmarc, postfix y dovecot; ufw 25 y 465/587/993 desde 10.10.0.0/16",Captura de pantalla 2026-12-03 115221.png
+439,08_DMZ-servicios/I_correo-MX2,082_dmz2-debconf-mail2.tempest.lab-e-instalar-postfix-y-opendkim.png,dmz2: debconf mail2.tempest.lab e instalar postfix y opendkim,Captura de pantalla 2026-12-03 115923.png
+440,08_DMZ-servicios/I_correo-MX2,083_dmz2-existe-etc-postfix-main.cf.png,dmz2: existe /etc/postfix/main.cf,Captura de pantalla 2026-12-03 120646.png
+442,08_DMZ-servicios/I_correo-MX2,084_host-scp-de-la-llave-dkim-s2026.private-de-dmz1-a-dmz2-y-borrado-local.png,Host: scp de la llave DKIM s2026.private de dmz1 a dmz2 y borrado local,Captura de pantalla 2026-12-03 120830.png
+443,08_DMZ-servicios/I_correo-MX2,085_dmz1-copia-temporal-de-la-llave-y-borrado.png,dmz1: copia temporal de la llave y borrado,Captura de pantalla 2026-12-03 120849.png
+444,08_DMZ-servicios/I_correo-MX2,086_dmz2-llave-dkim-en-etc-opendkim-keys-tempest.lab-600-opendkim.png,dmz2: llave DKIM en /etc/opendkim/keys/tempest.lab (600 opendkim),Captura de pantalla 2026-12-03 120924.png
+445,08_DMZ-servicios/I_correo-MX2,087_dmz2-postconf-mail2-como-relay-de-respaldo-hacia-mail1.tempest.lab-25.png,dmz2 postconf: mail2 como relay de respaldo hacia [mail1.tempest.lab]:25 (transport),Captura de pantalla 2026-12-03 121857.png
+446,08_DMZ-servicios/I_correo-MX2,088_dmz2-editar-etc-opendkim.conf.png,dmz2: editar /etc/opendkim.conf,Captura de pantalla 2026-12-03 122045.png
+447,08_DMZ-servicios/I_correo-MX2,089_dmz2-opendkim.conf-mismo-dominio-y-selector-s2026.png,dmz2 opendkim.conf: mismo dominio y selector s2026,Captura de pantalla 2026-12-03 122136.png
+448,08_DMZ-servicios/I_correo-MX2,090_dmz2-editar-etc-default-opendkim.png,dmz2: editar /etc/default/opendkim,Captura de pantalla 2026-12-03 122204.png
+449,08_DMZ-servicios/I_correo-MX2,091_dmz2-etc-default-opendkim-socket-inet-8891-localhost.png,dmz2 /etc/default/opendkim: SOCKET=inet:8891@localhost,Captura de pantalla 2026-12-03 122306.png
+450,08_DMZ-servicios/I_correo-MX2,092_dmz2-opendkim-escuchando-en-127.0.0.1-8891.png,dmz2: opendkim escuchando en 127.0.0.1:8891,Captura de pantalla 2026-12-03 122335.png
+451,08_DMZ-servicios/I_correo-MX2,093_dmz2-postfix-reiniciado-y-activo.png,dmz2: postfix reiniciado y activo,Captura de pantalla 2026-12-03 122410.png
+452,08_DMZ-servicios/I_correo-MX2,094_dmz2-habilitar-opendkim-y-postfix-ufw-25-tcp.png,dmz2: habilitar opendkim y postfix; ufw 25/tcp,Captura de pantalla 2026-12-03 122434.png
+453,08_DMZ-servicios/I_correo-MX2,095_dmz2-opendkim-y-postfix-activos-transport-a-mail1-y-conexion-a-mail1-2.png,"dmz2: opendkim y postfix activos, transport a mail1 y conexión a mail1:25 correcta",Captura de pantalla 2026-12-03 122525.png
+454,08_DMZ-servicios/J_DNS-correo,096_dmz1-registro-dkim-s2026.-domainkey-para-publicar.png,dmz1: registro DKIM s2026._domainkey para publicar,Captura de pantalla 2026-12-03 123551.png
+455,01_SRV-1/J_DNS-correo,067_srv1-editar-la-zona-var-lib-bind-db.tempest.lab.png,srv1: editar la zona /var/lib/bind/db.tempest.lab,Captura de pantalla 2026-12-03 123600.png
+456,01_SRV-1/J_DNS-correo,068_zona-mx-10-mail1-y-20-mail2-registros-a-de-todos-los-equipos-spf-dmarc.png,"Zona: MX 10 mail1 y 20 mail2, registros A de todos los equipos, SPF, DMARC y DKIM",Captura de pantalla 2026-12-03 123731.png
+457,01_SRV-1/J_DNS-correo,069_named-checkzone-ok-serial-2026120101-y-rndc-reload.png,named-checkzone OK (serial 2026120101) y rndc reload,Captura de pantalla 2026-12-03 123811.png
+458,05_Replica-ZFS/J_consulta-DKIM,055_dig-txt-s2026.-domainkey-desde-replica-el-registro-dkim-resuelve.png,dig TXT s2026._domainkey desde replica: el registro DKIM resuelve,Captura de pantalla 2026-12-03 124025.png
+459,08_DMZ-servicios/J_DNS-correo,097_dmz1-opendkim-usa-el-dns-10.10.30.1-sin-trustanchor-opendkim-testkey-k.png,dmz1: opendkim usa el DNS 10.10.30.1 sin TrustAnchor; opendkim-testkey: key OK,Captura de pantalla 2026-12-03 124956.png
+460,08_DMZ-servicios/J_DNS-correo,098_dmz2-lo-mismo-opendkim-testkey-key-ok.png,dmz2: lo mismo; opendkim-testkey: key OK,Captura de pantalla 2026-12-03 125210.png
+461,08_DMZ-servicios/K_prueba-correo,099_dmz2-enviar-correo-de-prueba-de-soporte-a-farid-tempest.lab.png,dmz2: enviar correo de prueba de soporte@ a farid@tempest.lab,Captura de pantalla 2026-12-03 125824.png
+462,08_DMZ-servicios/K_prueba-correo,100_buzon-de-farid-en-dmz1-spf-pass-y-firma-dkim-s2026-dmarc-none.png,Buzón de farid en dmz1: SPF Pass y firma DKIM s2026; dmarc=none,Captura de pantalla 2026-12-03 125832.png
+463,03_pfSense/F_NAT-publicacion,037_pfsense-firewall-nat.png,pfSense > Firewall > NAT,Captura de pantalla 2026-12-03 143528.png
+464,03_pfSense/F_NAT-publicacion,038_port-forward-vacio-add.png,Port Forward vacío > Add,Captura de pantalla 2026-12-03 143605.png
+465,03_pfSense/F_NAT-publicacion,039_nat-wan-192.168.100.4-443-a-la-vip-del-portal-10.10.30.100-443.png,NAT WAN 192.168.100.4:443 a la VIP del portal 10.10.30.100:443,Captura de pantalla 2026-12-03 143955.png
+466,03_pfSense/F_NAT-publicacion,040_nat-wan-192.168.100.4-25-a-mail1-10.10.30.11-25-mx-10.png,NAT WAN 192.168.100.4:25 a mail1 10.10.30.11:25 (MX 10),Captura de pantalla 2026-12-03 144151.png
+467,03_pfSense/F_NAT-publicacion,041_nat-wan-192.168.100.5-25-a-mail2-10.10.30.12-25-mx-20.png,NAT WAN 192.168.100.5:25 a mail2 10.10.30.12:25 (MX 20),Captura de pantalla 2026-12-03 144249.png
+468,03_pfSense/F_NAT-publicacion,042_tres-reglas-de-port-forward-y-apply-changes.png,Tres reglas de Port Forward y Apply Changes,Captura de pantalla 2026-12-03 144306.png

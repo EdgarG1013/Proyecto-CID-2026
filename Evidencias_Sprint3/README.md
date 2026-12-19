@@ -1,48 +1,20 @@
-# Evidencias Sprint 3 · Gestión, monitoreo y pruebas finales
+# Evidencias del Sprint 3
 
-Capturas del Sprint 3 (del 07/12/2026 al 12/12/2026): integración del laboratorio completo, monitoreo con alertas, registro centralizado, acceso administrativo seguro y las pruebas que demuestran cada control de la tríada CID en la sustentación.
+Capturas de la Fase 3 del proyecto (gestión, monitoreo, integridad, VPN, cliente, filtrado e IDS) y de los cambios finales para la sustentación. Cada carpeta tiene su propio README con la descripción de cada captura, en orden cronológico.
 
-> **Estado:** pendiente. Empieza al cerrar el Sprint 2.
+| Carpeta | Contenido | Capturas |
+| --- | --- | --- |
+| [`01-perimetro-wan-nat`](01-perimetro-wan-nat/) | Parte A: reglas WAN, NAT de puertos, límite de conexiones, reglas hacia GESTIÓN y Edge | 11 |
+| [`02-maquina-externa`](02-maquina-externa/) | Parte B: VM Externa (Alpine) que simula Internet | 10 |
+| [`03-pruebas-desde-internet`](03-pruebas-desde-internet/) | Parte C: lo publicado y lo no publicado vistos desde Internet | 13 |
+| [`04-gestion-instalacion`](04-gestion-instalacion/) | Parte D.1 a D.3: instalación y endurecimiento de GESTIÓN, certificado y acceso desde Windows | 33 |
+| [`05-registro-central`](05-registro-central/) | Parte D.4: registro centralizado de solo anexar (HU-22) | 19 |
+| [`06-nagios`](06-nagios/) | Parte D.5: monitoreo con Nagios y NRPE (HU-23) | 38 |
+| [`07-aide`](07-aide/) | Parte D.6: integridad de archivos con AIDE (HU-24) | 37 |
+| [`08-vpn-doble-factor`](08-vpn-doble-factor/) | Parte D.7: FreeRADIUS con TOTP y OpenVPN (HU-20) | 45 |
+| [`09-cliente`](09-cliente/) | Parte E: VM Cliente (Debian 13 Xfce) y pruebas de usuario | 59 |
+| [`10-pfblockerng`](10-pfblockerng/) | Parte F.1: filtrado de navegación con pfBlockerNG (HU-21) | 29 |
+| [`11-suricata`](11-suricata/) | Parte F.2: detección de intrusos con Suricata (HU-21) | 18 |
+| [`12-failover-mysql-y-nagios-rapido`](12-failover-mysql-y-nagios-rapido/) | Cambios finales: scripts de promoción de MySQL, alias del firewall y Nagios rápido | 16 |
 
-## Alcance
-
-| Frente | Responsable | Contenido | Pilar principal |
-| :-- | :-- | :-- | :-: |
-| Integración | Todo el equipo | Unión del perímetro, los servidores internos y la DMZ, construidos en equipos distintos con el mismo direccionamiento | — |
-| Monitoreo e integridad | Edgar García | Métricas, umbrales y alertas; monitoreo de integridad de archivos; registro centralizado con NTP | Disponibilidad / Integridad |
-| Acceso administrativo | Johnny Ortiz | VPN con doble factor; paneles solo accesibles desde la VLAN de gestión | Confidencialidad |
-| Respaldos y continuidad | Farid España | Esquema 3-2-1, snapshots, restauración con RTO y RPO medidos | Integridad |
-
-## Cómo está organizado
-
-Igual que el [Sprint 1](../Evidencias_Sprint1/README.md), con una carpeta adicional para las pruebas finales:
-
-- `00_` a `0N_`: una carpeta por máquina o servicio configurado en el sprint, con subcarpetas por fase (`A_`, `B_`...).
-- `Pruebas_CID/`: una subcarpeta por prueba de la matriz de cobertura, con la captura del resultado esperado y del obtenido.
-- Archivos numerados dentro de cada carpeta y con el código de la guía al final cuando aplique (`__MON-03`).
-- `indice_evidencias.csv` relaciona cada archivo con su nombre original.
-- Sin contraseñas, llaves, tokens ni códigos de doble factor visibles.
-
-## Matriz de pruebas de la tríada
-
-Cada control declarado en el informe se demuestra en vivo en la sustentación. Esta tabla enlaza la evidencia de cada uno.
-
-| Pilar | Control | Prueba | Evidencia |
-| :-: | :-- | :-- | :-- |
-| C | Segmentación con denegación por defecto | Conexión desde USUARIOS a la base de datos denegada | *(pendiente)* |
-| C | Cifrado en tránsito y en reposo | Certificado válido en el portal y volumen de datos cifrado | *(pendiente)* |
-| C | VPN con doble factor y gestión por VLAN 40 | Panel de administración inaccesible desde Internet | *(pendiente)* |
-| I | Replicación verificada | Retardo de réplica y escritura de prueba en el primario | *(pendiente)* |
-| I | Integridad de archivos con alerta | Alerta al modificar un archivo monitoreado | *(pendiente)* |
-| I | Registro centralizado y NTP | Eventos correlacionados con marca de tiempo consistente | *(pendiente)* |
-| I | Restauración probada | Restauración desde snapshot con suma de verificación idéntica | *(pendiente)* |
-| D | Alta disponibilidad del portal | El servicio sigue disponible al detener un nodo | *(pendiente)* |
-| D | Failover de la base de datos | Promoción de la réplica sin pérdida de transacciones | *(pendiente)* |
-| D | Alta disponibilidad del perímetro | Conmutación de la VIP del gateway de pfSense-1 a pfSense-2 | *(pendiente)* |
-| D | Monitoreo con umbrales | Alerta recibida al superar un umbral | *(pendiente)* |
-
-## Cambios de orden respecto a la hora de captura
-
-| Capturas | Se tomaron | Quedaron en | Motivo |
-| --- | --- | --- | --- |
-| *(se documentan al cerrar el sprint)* | | | |
+Total: 328 capturas. Se dejaron fuera las capturas repetidas y las que mostraban contraseñas, secretos o códigos de doble factor.

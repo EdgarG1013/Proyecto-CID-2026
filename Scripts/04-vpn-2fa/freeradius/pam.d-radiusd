@@ -1,0 +1,4 @@
+# /etc/pam.d/radiusd - primero el codigo TOTP, luego la contrasena del usuario
+auth    required  pam_google_authenticator.so forward_pass secret=/etc/freeradius/3.0/totp/${USER}/.google_authenticator user=freerad
+auth    required  pam_unix.so use_first_pass
+account required  pam_unix.so

@@ -1,0 +1,2 @@
+# Copiar a /root/.db-ha.conf (chmod 600). La clave real NO va en el repositorio.
+REPL_PASS='CAMBIAR_CLAVE_REPL'

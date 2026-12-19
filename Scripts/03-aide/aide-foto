@@ -1,0 +1,4 @@
+#!/bin/sh
+aide -c /etc/aide/aide-tempest.conf --init >/dev/null
+mv /var/lib/aide/aide-tempest.db.new /var/lib/aide/aide-tempest.db
+/usr/local/sbin/aide-revisar

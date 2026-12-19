@@ -1,0 +1,5 @@
+# DNSBL Custom_List del grupo Tempest_Bloqueados (pfSense -> pfBlockerNG -> DNSBL Groups)
+facebook.com
+www.facebook.com
+tiktok.com
+www.tiktok.com

@@ -1,0 +1,1 @@
+*/5 * * * * root chattr +a /var/log/central/*/ /var/log/central/*/*.log 2>/dev/null

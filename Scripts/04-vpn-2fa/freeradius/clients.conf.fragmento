@@ -1,0 +1,9 @@
+# Agregar al final de /etc/freeradius/3.0/clients.conf (el secreto real NO va en el repositorio)
+client pfsense1 {
+    ipaddr = 10.10.40.2
+    secret = CAMBIAR_SECRETO_RADIUS
+}
+client pfsense2 {
+    ipaddr = 10.10.40.3
+    secret = CAMBIAR_SECRETO_RADIUS
+}

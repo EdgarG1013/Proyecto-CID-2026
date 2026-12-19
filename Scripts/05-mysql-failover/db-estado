@@ -1,0 +1,5 @@
+#!/bin/sh
+# Muestra si este servidor es principal o réplica y cómo va la replicación
+mysql -e "SELECT @@hostname AS equipo, @@read_only AS solo_lectura, @@super_read_only AS super_ro"
+mysql -e "SHOW REPLICA STATUS\G" | grep -E 'Source_Host|Replica_IO_Running:|Replica_SQL_Running:|Seconds_Behind_Source|Last_IO_Error:|Last_SQL_Error:'
+mysql -e "SELECT COUNT(*) AS facturas FROM facturacion.facturas"

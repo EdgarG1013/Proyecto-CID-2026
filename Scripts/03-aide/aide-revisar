@@ -1,0 +1,5 @@
+#!/bin/sh
+aide -c /etc/aide/aide-tempest.conf --check > /var/log/aide/ultimo.txt 2>&1
+echo $? > /var/log/aide/codigo
+chgrp nagios /var/log/aide/*; chmod 640 /var/log/aide/*
+logger -t aide "codigo=$(cat /var/log/aide/codigo)"

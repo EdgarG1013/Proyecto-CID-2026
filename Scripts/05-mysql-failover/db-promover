@@ -1,0 +1,5 @@
+#!/bin/sh
+# Convierte ESTE servidor en principal (deja de replicar y acepta escrituras)
+set -e
+mysql -e "STOP REPLICA; RESET REPLICA ALL; SET GLOBAL super_read_only = OFF; SET GLOBAL read_only = OFF;"
+echo "$(hostname) es ahora el PRINCIPAL."

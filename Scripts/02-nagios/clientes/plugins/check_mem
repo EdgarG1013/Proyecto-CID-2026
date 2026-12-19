@@ -1,0 +1,6 @@
+#!/bin/sh
+W=${1:-80}; C=${2:-90}
+U=$(free | awk '/^Mem:/ {printf "%d", ($2-$7)*100/$2}')
+if [ "$U" -ge "$C" ]; then echo "CRITICAL - memoria usada ${U}%|mem=${U}%"; exit 2; fi
+if [ "$U" -ge "$W" ]; then echo "WARNING - memoria usada ${U}%|mem=${U}%"; exit 1; fi
+echo "OK - memoria usada ${U}%|mem=${U}%"; exit 0

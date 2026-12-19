@@ -1,0 +1,7 @@
+#!/bin/sh
+COD=$(cat /var/log/aide/codigo 2>/dev/null || echo X)
+case "$COD" in
+  0) echo "OK - sin cambios"; exit 0 ;;
+  X) echo "UNKNOWN - AIDE no ha corrido"; exit 3 ;;
+  *) echo "CRITICAL - AIDE detecto cambios (codigo $COD): $(grep -m3 -E '^(added|changed|removed): |^[fdl][ +-].* : /' /var/log/aide/ultimo.txt | tr '\n' ' ')"; exit 2 ;;
+esac

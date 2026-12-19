@@ -1,0 +1,12 @@
+#!/bin/sh
+# Convierte ESTE servidor en réplica de la IP indicada. Uso: db-replicar-de 10.10.20.11
+set -e
+FUENTE="$1"
+[ -n "$FUENTE" ] || { echo "Uso: db-replicar-de <IP del principal>"; exit 1; }
+. /root/.db-ha.conf
+mysql -e "SET GLOBAL super_read_only = ON; STOP REPLICA; RESET REPLICA ALL;
+ CHANGE REPLICATION SOURCE TO SOURCE_HOST='$FUENTE', SOURCE_USER='repl', SOURCE_PASSWORD='$REPL_PASS',
+ SOURCE_AUTO_POSITION=1, SOURCE_SSL=1, SOURCE_SSL_CA='/etc/mysql/tls/ca.crt', SOURCE_SSL_VERIFY_SERVER_CERT=1;
+ START REPLICA;"
+sleep 3
+/usr/local/sbin/db-estado
